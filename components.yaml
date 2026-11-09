@@ -3,9 +3,9 @@ os:
   - version: 1.35
     images:
     - image: container-registry.oracle.com/olcne/ock:1.35
-      sha: "sha256:952170c8084d86cfc3ac8dd7a6fc0bce0e41728dfdae0ccedd5455a49d34f31d"
+      sha: "sha256:00cfa6d9a851e6a225f03951da15c525de3472e7109b370bf9be61405239c70b"
     - image: container-registry.oracle.com/olcne/ock-ostree:1.35
-      sha: "sha256:8f20bc62a6dfd09600c010a07a7ac5a9d7688a18349d03c1afc9a88c5220bb2d"
+      sha: "sha256:4e390b00cfef47d0e9e60ad8a35c278bcc6ae7f5e01097ee765e8656992bd73a"
     rpms:
     - name: acl
       version: 2.4.0-1.el8_10
@@ -26,26 +26,26 @@ os:
       version: 4.4.20-6.el8_10
       hash: 206b8c8d4d04aa54e4579a020caebc6569e8476b
     - name: bind-libs
-      version: 9.11.36-16.el8_10.14
-      hash: 2ac5acb21f192137638739d1e1347843075cfb63
+      version: 9.11.36-18.el8_10
+      hash: c2222f1ecbabb08a00139179100a3c1389af314a
     - name: bind-libs-lite
-      version: 9.11.36-16.el8_10.14
-      hash: 5bf8fcfe8fbc1cfb31349b76cc81679a5cf9d907
+      version: 9.11.36-18.el8_10
+      hash: 3c88c769ba508a8b7f40f5740de68cabf7b3f038
     - name: bind-license
-      version: 9.11.36-16.el8_10.14
-      hash: 219870a5a41c6caf5ee36f76414cbc8cfcd0d29e
+      version: 9.11.36-18.el8_10
+      hash: 0c6b97e635477361a25d5bc0822dd42a8dcee95c
     - name: bind-utils
-      version: 9.11.36-16.el8_10.14
-      hash: 1691c395cef77b5407e06674ab1a5be55e94f55b
+      version: 9.11.36-18.el8_10
+      hash: 0846cfbdf0f7b94969fbfdda4fed5f8277bee68a
     - name: bluez
       version: 5.63-5.el8_10
       hash: 8d254649327c9136960c1b8326362b0cda9cd1e7
     - name: brotli
-      version: 1.0.6-4.el8_10
-      hash: 9cf2bb1fdec6b6996a13724fc45b5b530c0216ae
+      version: 1.0.6-5.el8_10
+      hash: ff627e96644eb65038bc8bbf2bfa9b4e277c5321
     - name: bubblewrap
-      version: 0.4.0-2.el8_10
-      hash: 9a9a6dafab29a4abfc960fe3f546158351e11581
+      version: 0.4.0-3.el8_10
+      hash: a698cb39b414f4b32d14cc150cb8de0e4c15926a
     - name: bzip2
       version: 1.0.6-28.el8_10
       hash: 97d2fdc6e8c9577361d12fe2b541016472fc0187
@@ -53,8 +53,8 @@ os:
       version: 1.0.6-28.el8_10
       hash: 2130244aeeef99bfcf809e28aed48786e67ebf30
     - name: ca-certificates
-      version: 2025.2.80_v9.0.304-80.2.el8_10
-      hash: 96520b9db4235cb64413ba2c6f6217c5ae6d09b6
+      version: 2026.2.92_v9.0.319-81.3.el8_10
+      hash: c7733bc7d495e66dc50ee12c2dde626ccbef3045
     - name: checkpolicy
       version: 2.9-1.el8
       hash: 2a511af259e80f15f6a7f800714bc20d86fbf57a
@@ -68,29 +68,29 @@ os:
       version: 0.33-3.el8
       hash: 179d6e28df944723ec933c043bf62162eeb688ae
     - name: conmon
-      version: 2.1.10-1.module+el8.10.0+91022+ea2ec71c
-      hash: fea1a28bebc41a401088c4197430bc7432efcd20
+      version: 2.1.10-2.module+el8.10.0+91087+698d4460
+      hash: 0260ab95bd244bc6620bbad63d9c6348887a29f8
     - name: conntrack-tools
       version: 1.4.4-11.el8
       hash: f449880d4254666c8db73c6355eff14f2687f4d6
     - name: containernetworking-cni
-      version: 1.3.0-1.el8
-      hash: 0b777f3cf78a82507da31cc4aebae7466fa01537
+      version: 1.3.1-2.el8
+      hash: 6f69671c8c1792460386b7ec364bba98c0624485
     - name: containernetworking-plugins
-      version: 1.9.1-1.el8
-      hash: fd9d4132670b8a28673d21193c1de64c9899eca7
+      version: 1.9.1-2.el8
+      hash: 6d6b4a665cc64d248f60522ae6fe1c55d40ec5fa
     - name: containers-common
-      version: 1-82.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: e6c83b7b10b4525d8ddca6c20ee22da410979cf5
+      version: 1-82.0.1.module+el8.10.0+91087+698d4460
+      hash: 91c0a909e9db2ecf7af55b62ea05d9359b95586c
     - name: container-selinux
-      version: 2.229.0-3.module+el8.10.0+91022+ea2ec71c
-      hash: 44cdf51b8a56679a0c12be7e662b3c5ff4835c4e
+      version: 2.229.0-3.module+el8.10.0+91087+698d4460
+      hash: 25ca9de8fe47ab09edcbfcd37fd1135fcce4b03d
     - name: coreutils
-      version: 8.30-20.0.1.el8_10
-      hash: cb3575056dc21efd5a2da80285ea452e4cb757aa
+      version: 8.30-21.0.1.el8_10
+      hash: 8478e59a318b6ca8e4c2133eeda712d8beaeb839
     - name: coreutils-common
-      version: 8.30-20.0.1.el8_10
-      hash: 55c88dc06a85f8d5fb0f7d9cdd670e36b47be015
+      version: 8.30-21.0.1.el8_10
+      hash: 16dcbbc0e3cb2d046890ac2944296b9b73b6de1b
     - name: cpio
       version: 2.12-11.el8
       hash: aacdaabc96225772435ee869a68b895fdbd68d3e
@@ -101,14 +101,14 @@ os:
       version: 2.9.6-15.el8
       hash: ef9ba11048332bcac92301ec9a6b1a2fe0a0998d
     - name: cri-o
-      version: 1.35.8-1.el8
-      hash: d0ae3a5f60b49eb2bf3506eed58686dd4d6dd8db
+      version: 1.35.11-1.el8
+      hash: cfb450b2b3fdaad48b83c288ac12858958d65eb3
     - name: cri-tools
       version: 1.35.0-1.el8
       hash: 442cc1e7b898d03bd5772e9c92b15ba4f56db774
     - name: criu
-      version: 3.18-5.module+el8.10.0+91022+ea2ec71c
-      hash: 273e5298bfa6aafbd76f1fc766c53a1d8b29017c
+      version: 3.18-5.module+el8.10.0+91087+698d4460
+      hash: 11ecb638910ef11e34cc595cd0ba9898f9fbdd13
     - name: crypto-policies
       version: 20230731-1.git3177e06.el8
       hash: 040329ad382ec2fbadc0cbf95d0ad6c4ab78233c
@@ -119,8 +119,8 @@ os:
       version: 2.3.7-7.el8
       hash: 7ef15bc53560b4e1964013ebce170778eaf05cfa
     - name: curl
-      version: 7.61.1-34.el8_10.13
-      hash: 94afc92b9c20875dee2b8a57a53c9336937645b9
+      version: 7.61.1-34.el8_10.18
+      hash: 9bf9ddf11405751237a6fcada52ed82a9990459b
     - name: cyrus-sasl-lib
       version: 2.1.27-6.el8_5
       hash: bff5133a48a1a70fda2ec757a382ec234fe675f2
@@ -164,8 +164,8 @@ os:
       version: 3.6-6.el8
       hash: 7105a0e3bb66234b8c152fad4c7260b11a15bd68
     - name: dnsmasq
-      version: 2.79-36.el8_10
-      hash: a383edac596ac175a1aaec2d524b82f11d9366d6
+      version: 2.79-37.el8_10
+      hash: 5ad731a0e713e58c94c9c8c28a90d23072055a8d
     - name: dosfstools
       version: 4.1-6.el8
       hash: 4f486d014dfec13cec583225dc3df287dd19ce21
@@ -209,8 +209,8 @@ os:
       version: 5.13-2.el8
       hash: 8779b6a7d0cee1027f44f927acebd3905e354851
     - name: expat
-      version: 2.5.0-2.el8_10
-      hash: d30e450d3bfac70c690371df89f02f4b45dc3bea
+      version: 2.5.0-6.el8_10
+      hash: 14fc683fab51c761c543f591d29919aefd3eb4bb
     - name: file
       version: 5.33-27.el8_10
       hash: bad952a428f6325e86ba1f1944cd4cab5c6db8db
@@ -248,14 +248,14 @@ os:
       version: 2.9.7-19.0.1.el8
       hash: e0852225d5ae346b65c27219fb6f4bbf8454f102
     - name: fuse-overlayfs
-      version: 1.13-1.module+el8.10.0+91022+ea2ec71c
-      hash: 3158cead3aec0029bed1c3db4a606476625671fb
+      version: 1.13-1.module+el8.10.0+91087+698d4460
+      hash: c8edb60cbb86e28339c0af5847b1b947f0bfda91
     - name: fwupd
       version: 2.1.6-1.0.1.el8_10
       hash: b8a0532c44d7e819d758b89a75a9bbbfd178bb7a
     - name: gawk
-      version: 4.2.1-4.el8
-      hash: 0db6ddfa7cd5ab5717cc51cf5057b12ae3ee36bb
+      version: 4.2.1-5.el8_10
+      hash: 4fe15f4464f413c440789a9e2566f7984e8a4341
     - name: gdbm
       version: 1.18-2.el8
       hash: 7b01b089ecf46ab078a5007510ffde7ff9ee9800
@@ -278,20 +278,20 @@ os:
       version: 0.19.8.1-17.el8
       hash: d0fe8f8d804899436d8fb17da32710a95e5471ee
     - name: glib2
-      version: 2.56.4-177.el8_10
-      hash: feeebc9e49a573a13ffe65c777850bad2afa6b00
+      version: 2.56.4-178.el8_10
+      hash: 0680cfed12c6492866f2faad0c894ace5c8958a1
     - name: glibc
-      version: 2.28-251.0.5.el8_10.40
-      hash: 6f2b0018eaa436fd35f1c158f02c2c969fbe2db8
+      version: 2.28-251.0.5.el8_10.48
+      hash: f86d43137ea81baf420ec20a5c62b38db237e9e1
     - name: glibc-all-langpacks
-      version: 2.28-251.0.5.el8_10.40
-      hash: d11a8b1655e28d18581ece92ee161c85dea8ba51
+      version: 2.28-251.0.5.el8_10.48
+      hash: 48e840dc8b0c3ffcad61447ee5021431fa773aff
     - name: glibc-common
-      version: 2.28-251.0.5.el8_10.40
-      hash: 5b7a1364cbc92cec4f0766e0890b1116d1bb8a99
+      version: 2.28-251.0.5.el8_10.48
+      hash: 63a6853e4728e8055c91b7b5ccedf0bbd1c5a8f0
     - name: glibc-gconv-extra
-      version: 2.28-251.0.5.el8_10.40
-      hash: a866213f3382221a5a1187aada1f29bb2428521e
+      version: 2.28-251.0.5.el8_10.48
+      hash: 718803d78d80874fabc9bd849a4ed697c72a8b17
     - name: glusterfs
       version: 6.0-56.4.el8
       hash: 2d3a34335151f72dc779b0c34fe9e840310d0e87
@@ -314,11 +314,11 @@ os:
       version: 2.2.20-4.el8_10
       hash: 9cc776098a9a1b21b9b2a7621e678a49924568b8
     - name: gnutls
-      version: 3.6.16-8.el8_10.6
-      hash: 37e7b419631ba7c5d3cfa095b5893e89d62d85b2
+      version: 3.6.16-8.0.1.el8_10.6
+      hash: 9b52f963e14cdb82e562ba16c1e3a1bd4e8b23e1
     - name: gobject-introspection
-      version: 1.56.1-1.el8
-      hash: 17fc169f554479e5e90e3dd139d4e9905e3cca69
+      version: 1.56.1-2.el8_10
+      hash: 5d2c9727e116c42417068385a7222ccb1a401aa7
     - name: gpgme
       version: 1.13.1-12.el8
       hash: 0e2f5939ca60edb5ecf44397132b047e80a07cc0
@@ -329,23 +329,23 @@ os:
       version: 1.22.3-18.el8
       hash: ddcce88fba6e3b57058b83fc9b4c0f939312bd74
     - name: grub2-common
-      version: 2.02-170.0.1.el8_10.2
-      hash: fdd9fd9d442271d806ec5037cabab6470317a6b0
+      version: 2.02-170.0.2.el8_10.3
+      hash: d961936d38be5fa896d14d47aa83d713f568f3c0
     - name: grub2-efi-x64
-      version: 2.02-170.0.1.el8_10.2
-      hash: 5ab918a11a7fc8f3ff42db9578c705f4455224aa
+      version: 2.02-170.0.2.el8_10.3
+      hash: 53010fe39ba4ee284a682e1317419a8ebb1d7eb0
     - name: grub2-tools
-      version: 2.02-170.0.1.el8_10.2
-      hash: 8407601a5321cc6dc4dbfe466cf358c5832f5f5a
+      version: 2.02-170.0.2.el8_10.3
+      hash: fdf77c7350c63fb37b9bc20aacdeea366e6e1109
     - name: grub2-tools-efi
-      version: 2.02-170.0.1.el8_10.2
-      hash: 4d9a389907bf1ec8cf53350eb0d28cccdfa4529c
+      version: 2.02-170.0.2.el8_10.3
+      hash: d2367fcb6cf5c7c953538bc36984433f1310e6e2
     - name: grub2-tools-extra
-      version: 2.02-170.0.1.el8_10.2
-      hash: 9924607726ebbfe11ee71e86fb582cc724b18170
+      version: 2.02-170.0.2.el8_10.3
+      hash: b961b9014e95040b81a6b9a7d61b4acac572938a
     - name: grub2-tools-minimal
-      version: 2.02-170.0.1.el8_10.2
-      hash: 28f827e8911cc428066bee4dad7b9b3e69a2a194
+      version: 2.02-170.0.2.el8_10.3
+      hash: 61b79fb943b958f7df9982ef1ac2494112d4a1a3
     - name: grubby
       version: 8.40-51.0.1.el8_10
       hash: be50682e5da1c689b82a11f4f6a459770c2f38bd
@@ -353,8 +353,8 @@ os:
       version: 0.8.0-21.el8
       hash: f062df5565318066b9f6f14a30ef9ac68c409449
     - name: gzip
-      version: 1.9-13.el8_5
-      hash: 32af0af589f6752bbaac29a8461e42e59efed02d
+      version: 1.9-15.el8_10
+      hash: edac62dcbc1d1c9943eb5d71d46fe66526ae7fde
     - name: hardlink
       version: 1.3-6.el8
       hash: af01f221b8453fdd5705fbc1390624cf45179fce
@@ -401,11 +401,11 @@ os:
       version: 1.9.2-1.el8
       hash: 3dbbd0695f014615e313bcfa4cf42841cd064bb9
     - name: iscsi-initiator-utils
-      version: 6.2.1.4-9.git095f59c.0.3.el8_10
-      hash: 37fb28f6527c9e7182728ea9a1178fc276821fe0
+      version: 6.2.1.4-9.git095f59c.0.4.el8_10
+      hash: 252550d174bc83fa8e4a543092a659a80e0717e9
     - name: iscsi-initiator-utils-iscsiuio
-      version: 6.2.1.4-9.git095f59c.0.3.el8_10
-      hash: eac11103280a949b69c955a6bf4a871b09af668c
+      version: 6.2.1.4-9.git095f59c.0.4.el8_10
+      hash: 8812b652c40820f86af58d947fbd7392b10727f6
     - name: isns-utils-libs
       version: 0.99-1.el8_10.1
       hash: 17ad7b98fff85f82273dd65cc1eb921a6afb69b3
@@ -422,29 +422,29 @@ os:
       version: 1.4.4-1.el8
       hash: 6e8b3766026f2799ad5950928157c578ed7f3043
     - name: kata-containers
-      version: 3.23.0-1.el8
-      hash: ff550225443a929f637ea21027972b5879713146
+      version: 4.2.0-1.el8
+      hash: 45ba2954e0167df0a8686de64f28f451289f8f4e
     - name: kbd
-      version: 2.0.4-11.el8
-      hash: 492bae89c6578ae81138d84b2554ad9eb2029671
+      version: 2.0.4-11.el8_10.1
+      hash: 84f953f8b2958791b24107885935efe0caa536c9
     - name: kbd-legacy
-      version: 2.0.4-11.el8
-      hash: b1f4e379f48e461770944f125525da201e442ec9
+      version: 2.0.4-11.el8_10.1
+      hash: e8be7381649391d310d3d3359a16df7794716339
     - name: kbd-misc
-      version: 2.0.4-11.el8
-      hash: b32b2c66424a7878247b59c1136a236208275852
+      version: 2.0.4-11.el8_10.1
+      hash: bd717c3e90fe7c6ae01946f0fb088a1e2234bf37
     - name: keepalived
       version: 2.1.5-11.el8_10
       hash: 5400aeaf1e576e9fb06198645bbc6f553fb74d67
     - name: kernel-uek-container
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: 5ef26e527779868f111e01fc2710088fbfced4ee
+      version: 5.15.0-326.222.4.el8uek
+      hash: cdca71d71d5029271e29b513ae8da1c3a54ab3fd
     - name: kernel-uek-core
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: 1416102e8ad8e0e6d30a85f7e3184dee0682f186
+      version: 5.15.0-326.222.4.el8uek
+      hash: feaafd5caeea26af71a4faf720c64c8682d33959
     - name: kernel-uek-modules
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: af71847c4f3cc803f9217b6416d023bfa9813d54
+      version: 5.15.0-326.222.4.el8uek
+      hash: 1041c1a29babcaa10e15b54b059040b9ae220b69
     - name: keyutils
       version: 1.5.10-9.0.1.el8
       hash: 2ee69624fc08a8d724049b6520050d5b4b2ab5af
@@ -464,17 +464,17 @@ os:
       version: 1.18.2-34.0.1.el8_10
       hash: d1fdf75da7d5740dec069195eb04c553938cb35e
     - name: kubeadm
-      version: 1.35.8-1.el8
-      hash: f9588ff0b0620638f5a6b2cbb0dc74e0d0f64112
+      version: 1.35.9-1.el8
+      hash: 5a45890feda1704ab9f2e130e8b71ede3fa7ca72
     - name: kubectl
-      version: 1.35.8-1.el8
-      hash: 4125bf733ecce97b90e1d51ed86e763738e8b104
+      version: 1.35.9-1.el8
+      hash: 89945634404381325d0958d666bc1b407655ee22
     - name: kubelet
-      version: 1.35.8-1.el8
-      hash: 31342a9bcece8ca4ef0e8141d8febce2e7d56d49
+      version: 1.35.9-1.el8
+      hash: ce1977b8f2121716df1be98ba893617b9817b2f0
     - name: kubernetes-imgs
-      version: 1.35.8-1.el8
-      hash: fcfc3ebb32852f3766419991bab112f952fe8057
+      version: 1.35.9-1.el8
+      hash: c66d73445b7f7a4cc4a2fb1b1d90ec6a0c39e778
     - name: less
       version: 530-3.el8_10
       hash: 9757a46a9d1667093f4e018af15e0a5b1cb41535
@@ -548,8 +548,8 @@ os:
       version: 0.6.12-4.el8_2.1
       hash: d97c04798cd504df6acbe28f1ced1b19c6231616
     - name: libcurl
-      version: 7.61.1-34.el8_10.13
-      hash: 8ead890160d58cb60d1a2fc1078f61b842396714
+      version: 7.61.1-34.el8_10.18
+      hash: b638643620d493b3fc0f3ddc3472cc8971b043f2
     - name: libdb
       version: 5.3.28-42.0.1.el8_4
       hash: 93d98ec64ffb968a5d16e8d902b4541ec394be28
@@ -566,8 +566,8 @@ os:
       version: 4.24-6.el8
       hash: 2ecec90e447767984c44d5bfe9eae52be627eeb4
     - name: libevent
-      version: 2.1.8-5.el8
-      hash: c4ade184aa910e3c8bbecc1bdf0789ce7cdc4537
+      version: 2.1.8-11.el8_10
+      hash: 8c967edd5580c28400dbf179e7ff62cfbda3b76d
     - name: libfdisk
       version: 2.32.1-48.0.2.el8_10
       hash: be6fe3a89649d94305622dac34daa7cd9414de1d
@@ -578,14 +578,14 @@ os:
       version: 3.1-24.el8
       hash: 2e418a4a80aa310d6dc8d435ee3dea8193cde402
     - name: libgcc
-      version: 8.5.0-28.0.1.el8_10
-      hash: e825bcf1742e4df18c6a608ac8f2d0d42d0c2c87
+      version: 8.5.0-30.0.1.el8_10
+      hash: 589c0453394b252298b73005487e427a00629f57
     - name: libgcrypt
       version: 1.8.5-8.el8_10
       hash: 43a56d7a4a80d8cb87cfeadc75e22ede97c74214
     - name: libgomp
-      version: 8.5.0-28.0.1.el8_10
-      hash: 50db9742b0373f64c03cebec2a125f179b72ac44
+      version: 8.5.0-30.0.1.el8_10
+      hash: de0df262cfe4be58bc0ec3cceb1653596f5f7aed
     - name: libgpg-error
       version: 1.31-1.el8
       hash: 9189c6fb1b5038c206a9f310b29dcf63c7b6f8a6
@@ -602,14 +602,14 @@ os:
       version: 1.3.1-40.el8
       hash: 731e73b6b1f7485e4e36269a4da46b85c6b8fa84
     - name: libiscsi
-      version: 1.18.0-8.module+el8.10.0+90906+a4794619
-      hash: 41388aef99989e77457305944eb4a273e7b1b04b
+      version: 1.18.0-8.module+el8.10.0+91004+a918c063
+      hash: d976e90bb6808f1c7e721e01ec4563f239f03ec8
     - name: libkcapi
-      version: 1.4.0-2.0.1.el8
-      hash: 977deeb100e4186b0e472005cd7b0aa0919f933e
+      version: 1.4.0-3.0.1.el8_10
+      hash: c09889e81f76a2e734eeeec3c8e20464c0c4033e
     - name: libkcapi-hmaccalc
-      version: 1.4.0-2.0.1.el8
-      hash: 420a7e44d2d324811d55bc4eeef66bc43e59b971
+      version: 1.4.0-3.0.1.el8_10
+      hash: a2b2023ae8e2bad65ddcfcc8757a371e6ba1c9bc
     - name: libksba
       version: 1.3.5-9.el8_7
       hash: f3a270f6656be71d89bee333b9eba3e3f26ca39c
@@ -665,8 +665,8 @@ os:
       version: 0.2.1-40.el8
       hash: 570a00da2a628e56f2ec35ba77c6051b59b6e47d
     - name: libpcap
-      version: 1.9.1-5.el8
-      hash: 54b9b03b0908b585737d3f8125b53ad71dcc5f39
+      version: 1.9.1-6.el8_10
+      hash: 64beef6f0b0c6454b1e003fe23adcd3f1bfb56d7
     - name: libpciaccess
       version: 0.14-1.el8
       hash: 58baa15cf6a17786a04b0b080f86ede31982072d
@@ -725,8 +725,8 @@ os:
       version: 2.11-5.el8
       hash: 7abfe541f9bcc93d10d9a38212643c69e6b8091c
     - name: libslirp
-      version: 4.4.0-2.module+el8.10.0+91022+ea2ec71c
-      hash: cea516080c05e5e202d9bc608bf84f57ae7df82f
+      version: 4.4.0-2.module+el8.10.0+91087+698d4460
+      hash: 34f2a686769ce1ef9599accec2507665474b1f4e
     - name: libsmartcols
       version: 2.32.1-48.0.2.el8_10
       hash: 3b7ed78edce8015eb0f33061bb773e69d58034d1
@@ -743,8 +743,8 @@ os:
       version: 0.9.6-17.el8_10
       hash: 9185cbd4a3f4a38bc6c1ce6fdf773f0fc4b0bfd4
     - name: libstdc++
-      version: 8.5.0-28.0.1.el8_10
-      hash: f69b44dc6db10920d1b0cc04f62aacd41cfcec3e
+      version: 8.5.0-30.0.1.el8_10
+      hash: ef8a845b0cb0ecc02be49cce4e91a17336e27c93
     - name: libtasn1
       version: 4.13-6.el8_10
       hash: 39caae0df26b9eadc17fe62bd1b79b940c0ed56e
@@ -785,8 +785,8 @@ os:
       version: 0.9.1-1.el8
       hash: c8f68b43b05e97f7815d3d37c083eedcea68197b
     - name: libxml2
-      version: 2.9.7-21.el8_10.7
-      hash: 4ce505081e668992b889d3f6f21aa7459b5cfc8c
+      version: 2.9.7-21.el8_10.10
+      hash: 36b091ebe0e179bd0c84d63eab2544cdfb45076e
     - name: libxmlb
       version: 0.3.28-2.el8_10
       hash: 71c0dfee46f08321dcc4477609b39e860c2a354c
@@ -797,11 +797,11 @@ os:
       version: 1.4.4-1.0.1.el8
       hash: fbcfddfd6315d835986727e279f02d1c8cb0081c
     - name: linux-firmware
-      version: 20260615-999.48.gite7eb98af.el8
-      hash: 6524849c22974e2cbc7ed057521af9f0d8abc273
+      version: 20261001-999.50.git965ee9b6.el8
+      hash: a24dcc2dd59b7b9d876b7b0ccbe8081c8a749cfa
     - name: linux-firmware-core
-      version: 20260615-999.48.gite7eb98af.el8
-      hash: 689b925313abe5be2023a7073477bc49a86ea191
+      version: 20261001-999.50.git965ee9b6.el8
+      hash: d33065b997cd74846dec3104c4ba30c6ef9fd273
     - name: lm_sensors-libs
       version: 3.4.0-23.20180522git70f7e08.el8
       hash: b31ff3a554604a43d66773ee3bae702aae5a6d83
@@ -827,14 +827,14 @@ os:
       version: 2.08-14.el8
       hash: b8473630bf347774a05efa06698e0938ce7fa8a1
     - name: mariadb-connector-c
-      version: 3.1.11-2.el8_3
-      hash: 0b4c7b3be49a90c3ec2d63e01b936c068d19042b
+      version: 3.1.11-3.el8_10
+      hash: ebdbcf7a5e84afeb0353e6b1c828c16e3780f6d4
     - name: mariadb-connector-c-config
-      version: 3.1.11-2.el8_3
-      hash: 3e367a200ed42ab2e5f5cb8fd3156546241bccaa
+      version: 3.1.11-3.el8_10
+      hash: bc7d51c7a8a9299bd6bbece6193b9eaec5f43cde
     - name: mdadm
-      version: 4.2-19.0.5.el8_10
-      hash: 5048d133b7c19a4be7bad7e64b5f1929786c96f5
+      version: 4.2-20.0.1.el8_10
+      hash: f832751a56b96c5dbaa2e887c2e5e29ba99cc74f
     - name: memstrack
       version: 0.2.5-2.el8
       hash: 90010ed5d5cb80a352fe6924fcd69465bbd287aa
@@ -893,26 +893,26 @@ os:
       version: 1.5-4.el8
       hash: 8a54f7cfb9952309fb057b7465170c7a951a175c
     - name: nspr
-      version: 4.36.0-2.el8_10
-      hash: d6e6b7d1f475e873c4edd0fd957a1ed1bcd85398
+      version: 4.39.0-3.el8_10
+      hash: 3bdb697b2bbb0fdb338243583c42ad35034df71f
     - name: nss
-      version: 3.112.0-8.el8_10
-      hash: 92aa95230569cb874b7a86aa6df8691a68015f22
+      version: 3.124.0-5.el8_10
+      hash: bd8c27f192429d641955dd58d3926e1e6409bd88
     - name: nss-altfiles
       version: 2.18.1-12.el8
       hash: 256767272ffafaa32571b89375feb6fc3c34fa7f
     - name: nss-softokn
-      version: 3.112.0-8.el8_10
-      hash: 0b4bb1d226ba75e58e1ca7ac20a45f248b9cd0bd
+      version: 3.124.0-5.el8_10
+      hash: 6048b1e9287d2f8e77e757a3b9e2ccdc34773f2b
     - name: nss-softokn-freebl
-      version: 3.112.0-8.el8_10
-      hash: 5a5189b0bfa5bbff701ec28429cc80628a079aad
+      version: 3.124.0-5.el8_10
+      hash: fb3d926e9fcdaf5b3907b03e95400ce2a5025b20
     - name: nss-sysinit
-      version: 3.112.0-8.el8_10
-      hash: bbf6eba1f8542044b75eff42e1b7093e037916db
+      version: 3.124.0-5.el8_10
+      hash: e9311ffdb0b6d63e647afff7364ad396b6c67e9f
     - name: nss-util
-      version: 3.112.0-8.el8_10
-      hash: b4539f4d15e3f0b4502f1a86b0a7ce8c73009686
+      version: 3.124.0-5.el8_10
+      hash: b98be107a91f392fdfd4f701c92fb9b2e7c4ff3f
     - name: numactl-libs
       version: 2.0.16-4.el8
       hash: 5e9f2effcb4061d84435e7dbbeafd822775cc88f
@@ -926,20 +926,20 @@ os:
       version: 2.4.46-21.el8_10
       hash: 009bcb3f60e76ec3478f2417ffcf19bec3844d29
     - name: openssh
-      version: 8.0p1-30.0.1.el8_10
-      hash: 0686364ab0cafc539cfc13b86a2e404f43579117
+      version: 8.0p1-34.0.1.el8_10
+      hash: 0e79b3a7004072b33877b45238209cd68f1bb7fe
     - name: openssh-clients
-      version: 8.0p1-30.0.1.el8_10
-      hash: 86b520026ff7cea49de9cf74d7a5c6d3e0c34f28
+      version: 8.0p1-34.0.1.el8_10
+      hash: b01e914a97945bbf4bdde4da113afd88f77ae176
     - name: openssh-server
-      version: 8.0p1-30.0.1.el8_10
-      hash: af41650e4b1920162a825703b5a7bf10821f8293
+      version: 8.0p1-34.0.1.el8_10
+      hash: 47a499d3557c1eee8e168886c551af3f55b97ab9
     - name: openssl
-      version: 1.1.1k-17.el8_6
-      hash: eafbf6d13baf49627af930776ad6f24e57b829b2
+      version: 1.1.1k-18.el8_6
+      hash: 578a7e45a31c5b9b8936d982969942d43a2dd54e
     - name: openssl-libs
-      version: 1.1.1k-17.el8_6
-      hash: f8d942ba7830516bfbf70c70be2ae73addb640e1
+      version: 1.1.1k-18.el8_6
+      hash: e58d40d67b585b78b2a08aa02b5cdda9c521f802
     - name: openssl-pkcs11
       version: 0.4.10-3.el8
       hash: 06b546533bebb603a7bf88633880658d63f77583
@@ -971,8 +971,8 @@ os:
       version: 0.80-4.el8
       hash: 4389e6b1ae5fef8128b9c421dc74af4bc9252da5
     - name: pcre2
-      version: 10.32-3.el8_6
-      hash: 29267d7f470a8702dfbac9c332f33a7fa7803324
+      version: 10.32-4.el8_10
+      hash: 745fa57d4e6a925af4a5afc184cf7543c4639391
     - name: pcre
       version: 8.42-6.el8
       hash: 8b60d9033fcd13fa47e91d76f541134327049cd3
@@ -995,8 +995,8 @@ os:
       version: 2.97-3.el8
       hash: de4dffbcc01ed7337b1c97a3392814880dc8cae9
     - name: perl-Errno
-      version: 1.28-423.el8_10
-      hash: ed62ef6c397e6aab72ffc67634f45ad8232edc5b
+      version: 1.28-423.el8_10.1
+      hash: 19d3d3a1a6a76bc2d451e8337f395b258a58567a
     - name: perl-Exporter
       version: 5.72-396.el8
       hash: f0320f38da5b8d30b2dba3bbd04f73838ace1957
@@ -1013,11 +1013,11 @@ os:
       version: 0.074-3.el8
       hash: 8a1d580a62bfca125a0a4b63756052c44d59260b
     - name: perl-interpreter
-      version: 5.26.3-423.el8_10
-      hash: 856be294d21f62b0c8e5bfc0656f123bc5e39512
+      version: 5.26.3-423.el8_10.1
+      hash: af1b3c5e7bbde575f98e08e80507fde5ab5e9390
     - name: perl-IO
-      version: 1.38-423.el8_10
-      hash: 1ab8234929e2bb814b1628bd1ccf14ba2e305906
+      version: 1.38-423.el8_10.1
+      hash: e92eb3eeec9ac55bb7aad493c29c5883952b5876
     - name: perl-IO-Socket-IP
       version: 0.39-5.el8
       hash: ad985ea27946533b759be1a70a8a8d5580945fa7
@@ -1028,11 +1028,11 @@ os:
       version: 3.11-3.el8
       hash: 8ce7d2bc52b2f66626d9b5803c56635c76cc2c29
     - name: perl-libs
-      version: 5.26.3-423.el8_10
-      hash: 51a0757a945b4e007e123d030b1ad2ff6993c8ae
+      version: 5.26.3-423.el8_10.1
+      hash: 88cb6f1898095259f370a136a602d1c20eb76fb7
     - name: perl-macros
-      version: 5.26.3-423.el8_10
-      hash: 377bff8ea456408d1b9fe3914858d15391d07a64
+      version: 5.26.3-423.el8_10.1
+      hash: 88cdd84329a3096a0bb77a00151c0025a584ad21
     - name: perl-MIME-Base64
       version: 3.15-396.el8
       hash: cfe13b9c5c0d3977504a9426ee949da1678317e6
@@ -1097,8 +1097,8 @@ os:
       version: 1.25-396.el8
       hash: 66dc51ed1ce2c09938faa353d2af32cc17c5f0d7
     - name: perl-URI
-      version: 1.73-3.el8
-      hash: 7d64c41eb6ff7367914943408aa9adffa48c7ecd
+      version: 1.73-4.el8_10
+      hash: 86151fecdf237d387a2779d6a5783d07d0a38397
     - name: pigz
       version: 2.4-4.el8
       hash: 322312e732ee2c92d300bc5a88748b39bfcd7355
@@ -1109,8 +1109,8 @@ os:
       version: 0.38.4-4.el8
       hash: fa48e59215038e2c10019ff4f66dcf3d01dec56e
     - name: platform-python
-      version: 3.6.8-78.0.1.el8_10
-      hash: b390385c4f5f6b3c1ba76d227dff74d08c8c6b42
+      version: 3.6.8-79.0.1.el8_10
+      hash: b5c6eced8feb1c14e205d01ddb7f732f0259cbf8
     - name: platform-python-pip
       version: 9.0.3-24.el8
       hash: 43cf4be47abcf15a33e1792a528094bddeb26c73
@@ -1118,17 +1118,17 @@ os:
       version: 39.2.0-9.el8_10
       hash: c3823c1bd15423897ab90d349347ce7c82cffd55
     - name: podman
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: be29427baab6f2a17647558e2ebd6970779f69fd
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 97f5e9e0c3a5212715cf69921ecdecfce4fb2113
     - name: podman-catatonit
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 1ce2b1b0ceb173075e9b2bc50b8570a294aa8d2d
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: c001bb7831effc5ae81c1c90a150a10479c315e4
     - name: podman-gvproxy
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 2809864898267ae58edce310e92ae8cea765cc60
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 751a1fc051b58271e5a18ec2d0f4dd2ef29aa3ae
     - name: podman-plugins
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 00ea6456106ac5a7a650d50236b0bb0fdfc4138d
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 51b0177a901f3e723d28874ca16ce672fdcd9d99
     - name: policycoreutils
       version: 2.9-26.0.1.el8_10
       hash: 68ca7657a1392b41573f4392fe2576c089e8022a
@@ -1136,11 +1136,11 @@ os:
       version: 2.9-26.0.1.el8_10
       hash: 79900b38a5aab0055e85c0e78da22a9d892b9a9a
     - name: polkit
-      version: 0.115-15.0.1.el8_10.2
-      hash: 8cc1fa91b42b9a19dd0c2da02240c5fbd540158a
+      version: 0.115-15.0.1.el8_10.3
+      hash: 0bff155b8d39f7ef951b49627202135c6dfd67f0
     - name: polkit-libs
-      version: 0.115-15.0.1.el8_10.2
-      hash: 1efff138883755ae9131f864561b5457914f63c6
+      version: 0.115-15.0.1.el8_10.3
+      hash: 4e4e73c98401f9b52b55426947ecc6d02f0122cd
     - name: polkit-pkla-compat
       version: 0.1-12.el8
       hash: 23d5a5049266d23867b6ae21e117a04ded8c65c2
@@ -1163,8 +1163,8 @@ os:
       version: 3.1.2-1.0.1.el8_10.1
       hash: dfa742e4ee557ae2a6cd973f99f173119d97dcb0
     - name: python3-bind
-      version: 9.11.36-16.el8_10.14
-      hash: d87aca362f0010e359609a86f5c13c56c94dc7dd
+      version: 9.11.36-18.el8_10
+      hash: d997a7090cf701d8344f53406f4b99ea9c01db51
     - name: python3-gobject-base
       version: 3.28.3-2.el8
       hash: 6f62e42ff19ef002c69d720e8e40c0fe9a21980b
@@ -1175,8 +1175,8 @@ os:
       version: 1.4.6-4.0.1.el8_10
       hash: 05470b6f817efe73f0c665976a992b2876f74695
     - name: python3-libs
-      version: 3.6.8-78.0.1.el8_10
-      hash: cbd868249a63dce88ad51d9f15600f98ff2de0c1
+      version: 3.6.8-79.0.1.el8_10
+      hash: 899fe15a65b51b3f53a6e4e28e43c190b528d42e
     - name: python3-libselinux
       version: 2.9-11.el8_10
       hash: aee9d8bfcb9600d77ff4b5c49a1dfa03ef43590d
@@ -1211,32 +1211,32 @@ os:
       version: 29.0.0-1.el8
       hash: 3c2399dd9eabe741c87db7b94489cef1e5a08d21
     - name: qemu-img
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: ea806cf19db75b108d228eabb80053612ee1f5f5
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 3e31c30f28ff094893c0010d675d27cb27d5a785
     - name: qemu-kvm
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 1f0fe0960ae522744d793f467a6530e3a0d4e569
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 44a919cdbc2a6f69fddf9bf1fc81a2cb09edf0f5
     - name: qemu-kvm-block-curl
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: cc1b9d0269f855757aa443519f1f4c7880ee35cf
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: b94520a5376de8dcb47035624132274cc127d30d
     - name: qemu-kvm-block-gluster
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 44046ca36324d837a05316ad9eea4c4ab7e8f46b
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 7022446e4ea3b022e8986836de0ea0461f0987f5
     - name: qemu-kvm-block-iscsi
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: d7aef3ad6e646a50b8657f3bf23a02dd858c1d6c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: ea3fe971b77d91c1ed9baef801f5245f9e39ffd7
     - name: qemu-kvm-block-rbd
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: bc145a346a5a2d7719d6bb2e37e391ad13103fd1
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 7b66c6af9e4b0b09ec20fcabbdc8cb9b53074bb2
     - name: qemu-kvm-block-ssh
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 3e425bedbb6594b1fb2b5463a7ac6a2863758b7c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 0c0145bf4fd3e51cb79bb021f4d7e9e0f4e37691
     - name: qemu-kvm-common
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 71e445a846b929882c64b9d746af433f6df6d97c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 6343788a180fc09bf63538fb121234c348c186d3
     - name: qemu-kvm-core
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 61e3819213410a2364145d3d6441760669910868
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 93d1f487797f08e0cae408752dfc3033e15f364b
     - name: quota
       version: 4.04-14.el8
       hash: df32144c795f7ac486c2c60e430bb2fbece0ba11
@@ -1250,8 +1250,8 @@ os:
       version: 8.10-0.2.0.1.el8
       hash: 2aeee824a86bb89c5e9ab841a46d3bee10d125f7
     - name: rpcbind
-      version: 1.2.5-10.el8
-      hash: b7ebb54125c43e2258464d6ec18107196a6b9cc7
+      version: 1.2.5-11.el8_10
+      hash: a7ada6fe95b06e0f945d2590be8cb498c98f35ca
     - name: rpm
       version: 4.14.3-32.0.1.el8_10
       hash: 2eab5b427f4dd7a60d7d53bc7530004e75cb5773
@@ -1268,14 +1268,14 @@ os:
       version: 4.14.3-32.0.1.el8_10
       hash: c1bb1eeeb6d549e0c2a30b1a8ad3e45d494a4fef
     - name: runc
-      version: 1.2.9-6.module+el8.10.0+91022+ea2ec71c
-      hash: 7a535008dddb3250cf11ff59d103192251702c76
+      version: 1.2.9-9.module+el8.10.0+91087+698d4460
+      hash: 05b47bfd2ae2f3929bebd6b4a836b49949d35a50
     - name: seabios-bin
-      version: 1.16.0-4.module+el8.10.0+90906+a4794619
-      hash: e1a2c6a8259b671131701b736461e24bd8ff88e6
+      version: 1.16.0-4.module+el8.10.0+91004+a918c063
+      hash: 4d73595a01c9513c4098fcf0f4b9bb33759d74e0
     - name: seavgabios-bin
-      version: 1.16.0-4.module+el8.10.0+90906+a4794619
-      hash: 582b7efb1f3a19c8f460670fad81565c14cf0f23
+      version: 1.16.0-4.module+el8.10.0+91004+a918c063
+      hash: 45db8630a5e6354783f5b54a94c96a72eaf9a9ef
     - name: sed
       version: 4.5-5.el8_10
       hash: 868f5bc55b0a5b551fe634c285f1ccefbc931c95
@@ -1289,8 +1289,8 @@ os:
       version: 2.12.2-9.el8
       hash: 9a4b791e17606aa37f58f254603672d78b8ed358
     - name: sgabios-bin
-      version: 0.20170427git-3.module+el8.10.0+90906+a4794619
-      hash: 1b8848cc81d5600e3fde5f500b9bfe17dc953a6f
+      version: 0.20170427git-3.module+el8.10.0+91004+a918c063
+      hash: e114cf7ca50c70b5e7d9a735d8f88256096b7ebb
     - name: shadow-utils
       version: 4.6-23.el8_10
       hash: e61db07ab1db39b8549d9f581829b65194769d7e
@@ -1304,11 +1304,11 @@ os:
       version: 15.8-4.0.3.el8_10
       hash: 5574f83134b24ab4635feb961bdc26ca99beb1b8
     - name: skopeo
-      version: 1.14.6-4.module+el8.10.0+91022+ea2ec71c
-      hash: 1da399bb28860c58c1387230864180d45ff00d23
+      version: 1.14.6-5.module+el8.10.0+91087+698d4460
+      hash: e342ba3c7dbeea81fe6698baeb486cf7f7a32040
     - name: slirp4netns
-      version: 1.2.3-1.module+el8.10.0+91022+ea2ec71c
-      hash: 356926e9f23c66685fe53470940f3a204919298f
+      version: 1.2.3-1.module+el8.10.0+91087+698d4460
+      hash: 539fba973d2ce6648e3ec8396dad7404c2958011
     - name: snappy
       version: 1.1.8-3.el8
       hash: 0b7eb0df322e1ed39a631a57265b4a37c7be0c00
@@ -1319,26 +1319,26 @@ os:
       version: 3.26.0-21.el8_10
       hash: cb2c146a3fb6546845ad4f7921db358121d0a649
     - name: sudo
-      version: 1.9.5p2-1.0.1.el8_10.5
-      hash: 5434824da67827b7cd558cd45cecfcea6a7d1509
+      version: 1.9.5p2-2.0.1.el8_10
+      hash: 226a8ae4811fbdf07696e482f27ff7233f149c41
     - name: systemd
-      version: 239-82.0.13.el8_10.17
-      hash: d26878b454402e9aae990493dbf07b4b74d1c110
+      version: 239-82.0.13.el8_10.19
+      hash: 49d1e20ed443f148cb8fbb3ad2da1a6879c37c07
     - name: systemd-container
-      version: 239-82.0.13.el8_10.17
-      hash: 295e54171e71a126f931f95b402a9d8c53d242b4
+      version: 239-82.0.13.el8_10.19
+      hash: af1f42f8525f94a177d70e537c8be25cb797ae9f
     - name: systemd-libs
-      version: 239-82.0.13.el8_10.17
-      hash: e05304346b69f8c436a47e0ea8dcecc5346a622b
+      version: 239-82.0.13.el8_10.19
+      hash: 854a76afee4dee80d8c1e211e484ae4bf6141aa9
     - name: systemd-pam
-      version: 239-82.0.13.el8_10.17
-      hash: ebb1f5927752b2bfd9acd8eb57671661c52604b9
+      version: 239-82.0.13.el8_10.19
+      hash: edac8c14450d91ea5a7e10bc58b4bad317db657a
     - name: systemd-udev
-      version: 239-82.0.13.el8_10.17
-      hash: 19dfeec2a57bc2e767935ff90faf3eda0d3c525d
+      version: 239-82.0.13.el8_10.19
+      hash: 0bc61882016ae9f61992289814038856cf5c62a3
     - name: tar
-      version: 1.30-11.el8_10
-      hash: 4456ddfc8b5ad0e02fd071689bd46f7a0051e8a4
+      version: 1.30-13.el8_10
+      hash: d30a375ffc503c091953387798299f432194b17d
     - name: thrift
       version: 0.13.0-2.el8
       hash: 91d6d0c96cac2ebb22c7dd74ee9ea95e55338144
@@ -1355,8 +1355,8 @@ os:
       version: 0.3.15-2.el8
       hash: 178478462a1ced9ef90beb443d9688ee4176fd6c
     - name: tzdata
-      version: 2026c-1.0.1.el8_10
-      hash: f3b60cbb09e6c33254248ae5a0ef6ce2b165d599
+      version: 2026e-1.0.1.el8_10
+      hash: dc4468df57f4f7871f3e2ae3fa69b9fa669fe5c3
     - name: udisks2
       version: 2.9.0-16.el8_10.1
       hash: baf7b91879596382c7001064fbefe6d9d56d9873
@@ -1367,8 +1367,8 @@ os:
       version: 2.32.1-48.0.2.el8_10
       hash: b33045f07a1d03489d4c3d627b540db9b815096a
     - name: vim-minimal
-      version: 8.0.1763-31.0.1.el8_10
-      hash: f0f9119675acb264538ebdf9df26227a8cbdb864
+      version: 8.0.1763-32.0.1.el8_10
+      hash: b579e127fdd3a7486cad3d1a659a2aec4d1d84c3
     - name: virtiofsd
       version: 1.8.0-3.el8
       hash: 7073396201e2ce47e98f5dd5ac28132eb6ab768c
@@ -1391,17 +1391,17 @@ os:
       version: 5.2.4-4.el8_6
       hash: 8c9f3722725416c3c46c4311b7b0b4f9b38d5fc9
     - name: yq
-      version: 4.53.6-1.el8
-      hash: cd86947fddc83bfd47ca33adc54bdbc82c4c8542
+      version: 4.54.1-2.el8
+      hash: 632bf491cfb3539e0c4be3069bdb454513d3472c
     - name: zlib
       version: 1.2.11-25.el8
       hash: 15db679f0556f628821355228706ebaef252f572
   - version: 1.34
     images:
     - image: container-registry.oracle.com/olcne/ock:1.34
-      sha: "sha256:e46505b88ef5dc3960eac1c1756c3ecade45f7ba8d6121b815e39e31b24dcde3"
+      sha: "sha256:22d6107121ce87107ac22ba44eb8c8ab332fda2953836b4a1665b0b8f2c9d557"
     - image: container-registry.oracle.com/olcne/ock-ostree:1.34
-      sha: "sha256:6a2a376b1d1539a7b1193002e967e7c4475491276356759e01437df021891ce8"
+      sha: "sha256:ab1c358a3d7d7222a81d3dc3c8e1cdcd9add1ce5e6c573cb6410c24fb9b0b43c"
     rpms:
     - name: acl
       version: 2.4.0-1.el8_10
@@ -1422,26 +1422,26 @@ os:
       version: 4.4.20-6.el8_10
       hash: 206b8c8d4d04aa54e4579a020caebc6569e8476b
     - name: bind-libs
-      version: 9.11.36-16.el8_10.14
-      hash: 2ac5acb21f192137638739d1e1347843075cfb63
+      version: 9.11.36-18.el8_10
+      hash: c2222f1ecbabb08a00139179100a3c1389af314a
     - name: bind-libs-lite
-      version: 9.11.36-16.el8_10.14
-      hash: 5bf8fcfe8fbc1cfb31349b76cc81679a5cf9d907
+      version: 9.11.36-18.el8_10
+      hash: 3c88c769ba508a8b7f40f5740de68cabf7b3f038
     - name: bind-license
-      version: 9.11.36-16.el8_10.14
-      hash: 219870a5a41c6caf5ee36f76414cbc8cfcd0d29e
+      version: 9.11.36-18.el8_10
+      hash: 0c6b97e635477361a25d5bc0822dd42a8dcee95c
     - name: bind-utils
-      version: 9.11.36-16.el8_10.14
-      hash: 1691c395cef77b5407e06674ab1a5be55e94f55b
+      version: 9.11.36-18.el8_10
+      hash: 0846cfbdf0f7b94969fbfdda4fed5f8277bee68a
     - name: bluez
       version: 5.63-5.el8_10
       hash: 8d254649327c9136960c1b8326362b0cda9cd1e7
     - name: brotli
-      version: 1.0.6-4.el8_10
-      hash: 9cf2bb1fdec6b6996a13724fc45b5b530c0216ae
+      version: 1.0.6-5.el8_10
+      hash: ff627e96644eb65038bc8bbf2bfa9b4e277c5321
     - name: bubblewrap
-      version: 0.4.0-2.el8_10
-      hash: 9a9a6dafab29a4abfc960fe3f546158351e11581
+      version: 0.4.0-3.el8_10
+      hash: a698cb39b414f4b32d14cc150cb8de0e4c15926a
     - name: bzip2
       version: 1.0.6-28.el8_10
       hash: 97d2fdc6e8c9577361d12fe2b541016472fc0187
@@ -1449,8 +1449,8 @@ os:
       version: 1.0.6-28.el8_10
       hash: 2130244aeeef99bfcf809e28aed48786e67ebf30
     - name: ca-certificates
-      version: 2025.2.80_v9.0.304-80.2.el8_10
-      hash: 96520b9db4235cb64413ba2c6f6217c5ae6d09b6
+      version: 2026.2.92_v9.0.319-81.3.el8_10
+      hash: c7733bc7d495e66dc50ee12c2dde626ccbef3045
     - name: checkpolicy
       version: 2.9-1.el8
       hash: 2a511af259e80f15f6a7f800714bc20d86fbf57a
@@ -1464,29 +1464,29 @@ os:
       version: 0.33-3.el8
       hash: 179d6e28df944723ec933c043bf62162eeb688ae
     - name: conmon
-      version: 2.1.10-1.module+el8.10.0+91022+ea2ec71c
-      hash: fea1a28bebc41a401088c4197430bc7432efcd20
+      version: 2.1.10-2.module+el8.10.0+91087+698d4460
+      hash: 0260ab95bd244bc6620bbad63d9c6348887a29f8
     - name: conntrack-tools
       version: 1.4.4-11.el8
       hash: f449880d4254666c8db73c6355eff14f2687f4d6
     - name: containernetworking-cni
-      version: 1.3.0-1.el8
-      hash: 0b777f3cf78a82507da31cc4aebae7466fa01537
+      version: 1.3.1-2.el8
+      hash: 6f69671c8c1792460386b7ec364bba98c0624485
     - name: containernetworking-plugins
-      version: 1.9.1-1.el8
-      hash: fd9d4132670b8a28673d21193c1de64c9899eca7
+      version: 1.9.1-2.el8
+      hash: 6d6b4a665cc64d248f60522ae6fe1c55d40ec5fa
     - name: containers-common
-      version: 1-82.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: e6c83b7b10b4525d8ddca6c20ee22da410979cf5
+      version: 1-82.0.1.module+el8.10.0+91087+698d4460
+      hash: 91c0a909e9db2ecf7af55b62ea05d9359b95586c
     - name: container-selinux
-      version: 2.229.0-3.module+el8.10.0+91022+ea2ec71c
-      hash: 44cdf51b8a56679a0c12be7e662b3c5ff4835c4e
+      version: 2.229.0-3.module+el8.10.0+91087+698d4460
+      hash: 25ca9de8fe47ab09edcbfcd37fd1135fcce4b03d
     - name: coreutils
-      version: 8.30-20.0.1.el8_10
-      hash: cb3575056dc21efd5a2da80285ea452e4cb757aa
+      version: 8.30-21.0.1.el8_10
+      hash: 8478e59a318b6ca8e4c2133eeda712d8beaeb839
     - name: coreutils-common
-      version: 8.30-20.0.1.el8_10
-      hash: 55c88dc06a85f8d5fb0f7d9cdd670e36b47be015
+      version: 8.30-21.0.1.el8_10
+      hash: 16dcbbc0e3cb2d046890ac2944296b9b73b6de1b
     - name: cpio
       version: 2.12-11.el8
       hash: aacdaabc96225772435ee869a68b895fdbd68d3e
@@ -1497,14 +1497,14 @@ os:
       version: 2.9.6-15.el8
       hash: ef9ba11048332bcac92301ec9a6b1a2fe0a0998d
     - name: cri-o
-      version: 1.34.11-1.el8
-      hash: 98b6d5d0a5f4dd380589b3c828b404f829092dca
+      version: 1.34.11-2.el8
+      hash: 12d4b913405b5de74355d258306790ae82130e87
     - name: cri-tools
       version: 1.34.0-1.el8
       hash: 5124ed102d3293a91240dbbdf630d5459e45d45e
     - name: criu
-      version: 3.18-5.module+el8.10.0+91022+ea2ec71c
-      hash: 273e5298bfa6aafbd76f1fc766c53a1d8b29017c
+      version: 3.18-5.module+el8.10.0+91087+698d4460
+      hash: 11ecb638910ef11e34cc595cd0ba9898f9fbdd13
     - name: crypto-policies
       version: 20230731-1.git3177e06.el8
       hash: 040329ad382ec2fbadc0cbf95d0ad6c4ab78233c
@@ -1515,8 +1515,8 @@ os:
       version: 2.3.7-7.el8
       hash: 7ef15bc53560b4e1964013ebce170778eaf05cfa
     - name: curl
-      version: 7.61.1-34.el8_10.13
-      hash: 94afc92b9c20875dee2b8a57a53c9336937645b9
+      version: 7.61.1-34.el8_10.18
+      hash: 9bf9ddf11405751237a6fcada52ed82a9990459b
     - name: cyrus-sasl-lib
       version: 2.1.27-6.el8_5
       hash: bff5133a48a1a70fda2ec757a382ec234fe675f2
@@ -1560,8 +1560,8 @@ os:
       version: 3.6-6.el8
       hash: 7105a0e3bb66234b8c152fad4c7260b11a15bd68
     - name: dnsmasq
-      version: 2.79-36.el8_10
-      hash: a383edac596ac175a1aaec2d524b82f11d9366d6
+      version: 2.79-37.el8_10
+      hash: 5ad731a0e713e58c94c9c8c28a90d23072055a8d
     - name: dosfstools
       version: 4.1-6.el8
       hash: 4f486d014dfec13cec583225dc3df287dd19ce21
@@ -1605,8 +1605,8 @@ os:
       version: 5.13-2.el8
       hash: 8779b6a7d0cee1027f44f927acebd3905e354851
     - name: expat
-      version: 2.5.0-2.el8_10
-      hash: d30e450d3bfac70c690371df89f02f4b45dc3bea
+      version: 2.5.0-6.el8_10
+      hash: 14fc683fab51c761c543f591d29919aefd3eb4bb
     - name: file
       version: 5.33-27.el8_10
       hash: bad952a428f6325e86ba1f1944cd4cab5c6db8db
@@ -1644,14 +1644,14 @@ os:
       version: 2.9.7-19.0.1.el8
       hash: e0852225d5ae346b65c27219fb6f4bbf8454f102
     - name: fuse-overlayfs
-      version: 1.13-1.module+el8.10.0+91022+ea2ec71c
-      hash: 3158cead3aec0029bed1c3db4a606476625671fb
+      version: 1.13-1.module+el8.10.0+91087+698d4460
+      hash: c8edb60cbb86e28339c0af5847b1b947f0bfda91
     - name: fwupd
       version: 2.1.6-1.0.1.el8_10
       hash: b8a0532c44d7e819d758b89a75a9bbbfd178bb7a
     - name: gawk
-      version: 4.2.1-4.el8
-      hash: 0db6ddfa7cd5ab5717cc51cf5057b12ae3ee36bb
+      version: 4.2.1-5.el8_10
+      hash: 4fe15f4464f413c440789a9e2566f7984e8a4341
     - name: gdbm
       version: 1.18-2.el8
       hash: 7b01b089ecf46ab078a5007510ffde7ff9ee9800
@@ -1674,20 +1674,20 @@ os:
       version: 0.19.8.1-17.el8
       hash: d0fe8f8d804899436d8fb17da32710a95e5471ee
     - name: glib2
-      version: 2.56.4-177.el8_10
-      hash: feeebc9e49a573a13ffe65c777850bad2afa6b00
+      version: 2.56.4-178.el8_10
+      hash: 0680cfed12c6492866f2faad0c894ace5c8958a1
     - name: glibc
-      version: 2.28-251.0.5.el8_10.40
-      hash: 6f2b0018eaa436fd35f1c158f02c2c969fbe2db8
+      version: 2.28-251.0.5.el8_10.48
+      hash: f86d43137ea81baf420ec20a5c62b38db237e9e1
     - name: glibc-all-langpacks
-      version: 2.28-251.0.5.el8_10.40
-      hash: d11a8b1655e28d18581ece92ee161c85dea8ba51
+      version: 2.28-251.0.5.el8_10.48
+      hash: 48e840dc8b0c3ffcad61447ee5021431fa773aff
     - name: glibc-common
-      version: 2.28-251.0.5.el8_10.40
-      hash: 5b7a1364cbc92cec4f0766e0890b1116d1bb8a99
+      version: 2.28-251.0.5.el8_10.48
+      hash: 63a6853e4728e8055c91b7b5ccedf0bbd1c5a8f0
     - name: glibc-gconv-extra
-      version: 2.28-251.0.5.el8_10.40
-      hash: a866213f3382221a5a1187aada1f29bb2428521e
+      version: 2.28-251.0.5.el8_10.48
+      hash: 718803d78d80874fabc9bd849a4ed697c72a8b17
     - name: glusterfs
       version: 6.0-56.4.el8
       hash: 2d3a34335151f72dc779b0c34fe9e840310d0e87
@@ -1710,11 +1710,11 @@ os:
       version: 2.2.20-4.el8_10
       hash: 9cc776098a9a1b21b9b2a7621e678a49924568b8
     - name: gnutls
-      version: 3.6.16-8.el8_10.6
-      hash: 37e7b419631ba7c5d3cfa095b5893e89d62d85b2
+      version: 3.6.16-8.0.1.el8_10.6
+      hash: 9b52f963e14cdb82e562ba16c1e3a1bd4e8b23e1
     - name: gobject-introspection
-      version: 1.56.1-1.el8
-      hash: 17fc169f554479e5e90e3dd139d4e9905e3cca69
+      version: 1.56.1-2.el8_10
+      hash: 5d2c9727e116c42417068385a7222ccb1a401aa7
     - name: gpgme
       version: 1.13.1-12.el8
       hash: 0e2f5939ca60edb5ecf44397132b047e80a07cc0
@@ -1725,23 +1725,23 @@ os:
       version: 1.22.3-18.el8
       hash: ddcce88fba6e3b57058b83fc9b4c0f939312bd74
     - name: grub2-common
-      version: 2.02-170.0.1.el8_10.2
-      hash: fdd9fd9d442271d806ec5037cabab6470317a6b0
+      version: 2.02-170.0.2.el8_10.3
+      hash: d961936d38be5fa896d14d47aa83d713f568f3c0
     - name: grub2-efi-x64
-      version: 2.02-170.0.1.el8_10.2
-      hash: 5ab918a11a7fc8f3ff42db9578c705f4455224aa
+      version: 2.02-170.0.2.el8_10.3
+      hash: 53010fe39ba4ee284a682e1317419a8ebb1d7eb0
     - name: grub2-tools
-      version: 2.02-170.0.1.el8_10.2
-      hash: 8407601a5321cc6dc4dbfe466cf358c5832f5f5a
+      version: 2.02-170.0.2.el8_10.3
+      hash: fdf77c7350c63fb37b9bc20aacdeea366e6e1109
     - name: grub2-tools-efi
-      version: 2.02-170.0.1.el8_10.2
-      hash: 4d9a389907bf1ec8cf53350eb0d28cccdfa4529c
+      version: 2.02-170.0.2.el8_10.3
+      hash: d2367fcb6cf5c7c953538bc36984433f1310e6e2
     - name: grub2-tools-extra
-      version: 2.02-170.0.1.el8_10.2
-      hash: 9924607726ebbfe11ee71e86fb582cc724b18170
+      version: 2.02-170.0.2.el8_10.3
+      hash: b961b9014e95040b81a6b9a7d61b4acac572938a
     - name: grub2-tools-minimal
-      version: 2.02-170.0.1.el8_10.2
-      hash: 28f827e8911cc428066bee4dad7b9b3e69a2a194
+      version: 2.02-170.0.2.el8_10.3
+      hash: 61b79fb943b958f7df9982ef1ac2494112d4a1a3
     - name: grubby
       version: 8.40-51.0.1.el8_10
       hash: be50682e5da1c689b82a11f4f6a459770c2f38bd
@@ -1749,8 +1749,8 @@ os:
       version: 0.8.0-21.el8
       hash: f062df5565318066b9f6f14a30ef9ac68c409449
     - name: gzip
-      version: 1.9-13.el8_5
-      hash: 32af0af589f6752bbaac29a8461e42e59efed02d
+      version: 1.9-15.el8_10
+      hash: edac62dcbc1d1c9943eb5d71d46fe66526ae7fde
     - name: hardlink
       version: 1.3-6.el8
       hash: af01f221b8453fdd5705fbc1390624cf45179fce
@@ -1797,11 +1797,11 @@ os:
       version: 1.9.2-1.el8
       hash: 3dbbd0695f014615e313bcfa4cf42841cd064bb9
     - name: iscsi-initiator-utils
-      version: 6.2.1.4-9.git095f59c.0.3.el8_10
-      hash: 37fb28f6527c9e7182728ea9a1178fc276821fe0
+      version: 6.2.1.4-9.git095f59c.0.4.el8_10
+      hash: 252550d174bc83fa8e4a543092a659a80e0717e9
     - name: iscsi-initiator-utils-iscsiuio
-      version: 6.2.1.4-9.git095f59c.0.3.el8_10
-      hash: eac11103280a949b69c955a6bf4a871b09af668c
+      version: 6.2.1.4-9.git095f59c.0.4.el8_10
+      hash: 8812b652c40820f86af58d947fbd7392b10727f6
     - name: isns-utils-libs
       version: 0.99-1.el8_10.1
       hash: 17ad7b98fff85f82273dd65cc1eb921a6afb69b3
@@ -1818,29 +1818,29 @@ os:
       version: 1.4.4-1.el8
       hash: 6e8b3766026f2799ad5950928157c578ed7f3043
     - name: kata-containers
-      version: 3.23.0-1.el8
-      hash: ff550225443a929f637ea21027972b5879713146
+      version: 4.2.0-1.el8
+      hash: 45ba2954e0167df0a8686de64f28f451289f8f4e
     - name: kbd
-      version: 2.0.4-11.el8
-      hash: 492bae89c6578ae81138d84b2554ad9eb2029671
+      version: 2.0.4-11.el8_10.1
+      hash: 84f953f8b2958791b24107885935efe0caa536c9
     - name: kbd-legacy
-      version: 2.0.4-11.el8
-      hash: b1f4e379f48e461770944f125525da201e442ec9
+      version: 2.0.4-11.el8_10.1
+      hash: e8be7381649391d310d3d3359a16df7794716339
     - name: kbd-misc
-      version: 2.0.4-11.el8
-      hash: b32b2c66424a7878247b59c1136a236208275852
+      version: 2.0.4-11.el8_10.1
+      hash: bd717c3e90fe7c6ae01946f0fb088a1e2234bf37
     - name: keepalived
       version: 2.1.5-11.el8_10
       hash: 5400aeaf1e576e9fb06198645bbc6f553fb74d67
     - name: kernel-uek-container
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: 5ef26e527779868f111e01fc2710088fbfced4ee
+      version: 5.15.0-326.222.4.el8uek
+      hash: cdca71d71d5029271e29b513ae8da1c3a54ab3fd
     - name: kernel-uek-core
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: 1416102e8ad8e0e6d30a85f7e3184dee0682f186
+      version: 5.15.0-326.222.4.el8uek
+      hash: feaafd5caeea26af71a4faf720c64c8682d33959
     - name: kernel-uek-modules
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: af71847c4f3cc803f9217b6416d023bfa9813d54
+      version: 5.15.0-326.222.4.el8uek
+      hash: 1041c1a29babcaa10e15b54b059040b9ae220b69
     - name: keyutils
       version: 1.5.10-9.0.1.el8
       hash: 2ee69624fc08a8d724049b6520050d5b4b2ab5af
@@ -1860,17 +1860,17 @@ os:
       version: 1.18.2-34.0.1.el8_10
       hash: d1fdf75da7d5740dec069195eb04c553938cb35e
     - name: kubeadm
-      version: 1.34.11-1.el8
-      hash: e4452ff249fde44514ad3a9e597ad5c9f900d456
+      version: 1.34.12-1.el8
+      hash: b545ecd633d6d29406ab4cd0e10062f8b23d156b
     - name: kubectl
-      version: 1.34.11-1.el8
-      hash: dd8709df1d23152699040e21d6a4685e7a195afe
+      version: 1.34.12-1.el8
+      hash: 898dca2c890892bea41d462a2564023d2e2e1325
     - name: kubelet
-      version: 1.34.11-1.el8
-      hash: 2ba6d9142aa4f36c4391dfb2d8d5b3a531627ae7
+      version: 1.34.12-1.el8
+      hash: ba61c7ea2584f255845a03075d33d725cca3a2e2
     - name: kubernetes-imgs
-      version: 1.34.11-1.el8
-      hash: f8d475fd305fe483cdcb4cc6bd0530d949ef5a18
+      version: 1.34.12-1.el8
+      hash: 494ff68811af81c5dfe969ccb69adf50eee71ce1
     - name: less
       version: 530-3.el8_10
       hash: 9757a46a9d1667093f4e018af15e0a5b1cb41535
@@ -1944,8 +1944,8 @@ os:
       version: 0.6.12-4.el8_2.1
       hash: d97c04798cd504df6acbe28f1ced1b19c6231616
     - name: libcurl
-      version: 7.61.1-34.el8_10.13
-      hash: 8ead890160d58cb60d1a2fc1078f61b842396714
+      version: 7.61.1-34.el8_10.18
+      hash: b638643620d493b3fc0f3ddc3472cc8971b043f2
     - name: libdb
       version: 5.3.28-42.0.1.el8_4
       hash: 93d98ec64ffb968a5d16e8d902b4541ec394be28
@@ -1962,8 +1962,8 @@ os:
       version: 4.24-6.el8
       hash: 2ecec90e447767984c44d5bfe9eae52be627eeb4
     - name: libevent
-      version: 2.1.8-5.el8
-      hash: c4ade184aa910e3c8bbecc1bdf0789ce7cdc4537
+      version: 2.1.8-11.el8_10
+      hash: 8c967edd5580c28400dbf179e7ff62cfbda3b76d
     - name: libfdisk
       version: 2.32.1-48.0.2.el8_10
       hash: be6fe3a89649d94305622dac34daa7cd9414de1d
@@ -1974,14 +1974,14 @@ os:
       version: 3.1-24.el8
       hash: 2e418a4a80aa310d6dc8d435ee3dea8193cde402
     - name: libgcc
-      version: 8.5.0-28.0.1.el8_10
-      hash: e825bcf1742e4df18c6a608ac8f2d0d42d0c2c87
+      version: 8.5.0-30.0.1.el8_10
+      hash: 589c0453394b252298b73005487e427a00629f57
     - name: libgcrypt
       version: 1.8.5-8.el8_10
       hash: 43a56d7a4a80d8cb87cfeadc75e22ede97c74214
     - name: libgomp
-      version: 8.5.0-28.0.1.el8_10
-      hash: 50db9742b0373f64c03cebec2a125f179b72ac44
+      version: 8.5.0-30.0.1.el8_10
+      hash: de0df262cfe4be58bc0ec3cceb1653596f5f7aed
     - name: libgpg-error
       version: 1.31-1.el8
       hash: 9189c6fb1b5038c206a9f310b29dcf63c7b6f8a6
@@ -1998,14 +1998,14 @@ os:
       version: 1.3.1-40.el8
       hash: 731e73b6b1f7485e4e36269a4da46b85c6b8fa84
     - name: libiscsi
-      version: 1.18.0-8.module+el8.10.0+90906+a4794619
-      hash: 41388aef99989e77457305944eb4a273e7b1b04b
+      version: 1.18.0-8.module+el8.10.0+91004+a918c063
+      hash: d976e90bb6808f1c7e721e01ec4563f239f03ec8
     - name: libkcapi
-      version: 1.4.0-2.0.1.el8
-      hash: 977deeb100e4186b0e472005cd7b0aa0919f933e
+      version: 1.4.0-3.0.1.el8_10
+      hash: c09889e81f76a2e734eeeec3c8e20464c0c4033e
     - name: libkcapi-hmaccalc
-      version: 1.4.0-2.0.1.el8
-      hash: 420a7e44d2d324811d55bc4eeef66bc43e59b971
+      version: 1.4.0-3.0.1.el8_10
+      hash: a2b2023ae8e2bad65ddcfcc8757a371e6ba1c9bc
     - name: libksba
       version: 1.3.5-9.el8_7
       hash: f3a270f6656be71d89bee333b9eba3e3f26ca39c
@@ -2061,8 +2061,8 @@ os:
       version: 0.2.1-40.el8
       hash: 570a00da2a628e56f2ec35ba77c6051b59b6e47d
     - name: libpcap
-      version: 1.9.1-5.el8
-      hash: 54b9b03b0908b585737d3f8125b53ad71dcc5f39
+      version: 1.9.1-6.el8_10
+      hash: 64beef6f0b0c6454b1e003fe23adcd3f1bfb56d7
     - name: libpciaccess
       version: 0.14-1.el8
       hash: 58baa15cf6a17786a04b0b080f86ede31982072d
@@ -2121,8 +2121,8 @@ os:
       version: 2.11-5.el8
       hash: 7abfe541f9bcc93d10d9a38212643c69e6b8091c
     - name: libslirp
-      version: 4.4.0-2.module+el8.10.0+91022+ea2ec71c
-      hash: cea516080c05e5e202d9bc608bf84f57ae7df82f
+      version: 4.4.0-2.module+el8.10.0+91087+698d4460
+      hash: 34f2a686769ce1ef9599accec2507665474b1f4e
     - name: libsmartcols
       version: 2.32.1-48.0.2.el8_10
       hash: 3b7ed78edce8015eb0f33061bb773e69d58034d1
@@ -2139,8 +2139,8 @@ os:
       version: 0.9.6-17.el8_10
       hash: 9185cbd4a3f4a38bc6c1ce6fdf773f0fc4b0bfd4
     - name: libstdc++
-      version: 8.5.0-28.0.1.el8_10
-      hash: f69b44dc6db10920d1b0cc04f62aacd41cfcec3e
+      version: 8.5.0-30.0.1.el8_10
+      hash: ef8a845b0cb0ecc02be49cce4e91a17336e27c93
     - name: libtasn1
       version: 4.13-6.el8_10
       hash: 39caae0df26b9eadc17fe62bd1b79b940c0ed56e
@@ -2181,8 +2181,8 @@ os:
       version: 0.9.1-1.el8
       hash: c8f68b43b05e97f7815d3d37c083eedcea68197b
     - name: libxml2
-      version: 2.9.7-21.el8_10.7
-      hash: 4ce505081e668992b889d3f6f21aa7459b5cfc8c
+      version: 2.9.7-21.el8_10.10
+      hash: 36b091ebe0e179bd0c84d63eab2544cdfb45076e
     - name: libxmlb
       version: 0.3.28-2.el8_10
       hash: 71c0dfee46f08321dcc4477609b39e860c2a354c
@@ -2193,11 +2193,11 @@ os:
       version: 1.4.4-1.0.1.el8
       hash: fbcfddfd6315d835986727e279f02d1c8cb0081c
     - name: linux-firmware
-      version: 20260615-999.48.gite7eb98af.el8
-      hash: 6524849c22974e2cbc7ed057521af9f0d8abc273
+      version: 20261001-999.50.git965ee9b6.el8
+      hash: a24dcc2dd59b7b9d876b7b0ccbe8081c8a749cfa
     - name: linux-firmware-core
-      version: 20260615-999.48.gite7eb98af.el8
-      hash: 689b925313abe5be2023a7073477bc49a86ea191
+      version: 20261001-999.50.git965ee9b6.el8
+      hash: d33065b997cd74846dec3104c4ba30c6ef9fd273
     - name: lm_sensors-libs
       version: 3.4.0-23.20180522git70f7e08.el8
       hash: b31ff3a554604a43d66773ee3bae702aae5a6d83
@@ -2223,14 +2223,14 @@ os:
       version: 2.08-14.el8
       hash: b8473630bf347774a05efa06698e0938ce7fa8a1
     - name: mariadb-connector-c
-      version: 3.1.11-2.el8_3
-      hash: 0b4c7b3be49a90c3ec2d63e01b936c068d19042b
+      version: 3.1.11-3.el8_10
+      hash: ebdbcf7a5e84afeb0353e6b1c828c16e3780f6d4
     - name: mariadb-connector-c-config
-      version: 3.1.11-2.el8_3
-      hash: 3e367a200ed42ab2e5f5cb8fd3156546241bccaa
+      version: 3.1.11-3.el8_10
+      hash: bc7d51c7a8a9299bd6bbece6193b9eaec5f43cde
     - name: mdadm
-      version: 4.2-19.0.5.el8_10
-      hash: 5048d133b7c19a4be7bad7e64b5f1929786c96f5
+      version: 4.2-20.0.1.el8_10
+      hash: f832751a56b96c5dbaa2e887c2e5e29ba99cc74f
     - name: memstrack
       version: 0.2.5-2.el8
       hash: 90010ed5d5cb80a352fe6924fcd69465bbd287aa
@@ -2289,26 +2289,26 @@ os:
       version: 1.5-4.el8
       hash: 8a54f7cfb9952309fb057b7465170c7a951a175c
     - name: nspr
-      version: 4.36.0-2.el8_10
-      hash: d6e6b7d1f475e873c4edd0fd957a1ed1bcd85398
+      version: 4.39.0-3.el8_10
+      hash: 3bdb697b2bbb0fdb338243583c42ad35034df71f
     - name: nss
-      version: 3.112.0-8.el8_10
-      hash: 92aa95230569cb874b7a86aa6df8691a68015f22
+      version: 3.124.0-5.el8_10
+      hash: bd8c27f192429d641955dd58d3926e1e6409bd88
     - name: nss-altfiles
       version: 2.18.1-12.el8
       hash: 256767272ffafaa32571b89375feb6fc3c34fa7f
     - name: nss-softokn
-      version: 3.112.0-8.el8_10
-      hash: 0b4bb1d226ba75e58e1ca7ac20a45f248b9cd0bd
+      version: 3.124.0-5.el8_10
+      hash: 6048b1e9287d2f8e77e757a3b9e2ccdc34773f2b
     - name: nss-softokn-freebl
-      version: 3.112.0-8.el8_10
-      hash: 5a5189b0bfa5bbff701ec28429cc80628a079aad
+      version: 3.124.0-5.el8_10
+      hash: fb3d926e9fcdaf5b3907b03e95400ce2a5025b20
     - name: nss-sysinit
-      version: 3.112.0-8.el8_10
-      hash: bbf6eba1f8542044b75eff42e1b7093e037916db
+      version: 3.124.0-5.el8_10
+      hash: e9311ffdb0b6d63e647afff7364ad396b6c67e9f
     - name: nss-util
-      version: 3.112.0-8.el8_10
-      hash: b4539f4d15e3f0b4502f1a86b0a7ce8c73009686
+      version: 3.124.0-5.el8_10
+      hash: b98be107a91f392fdfd4f701c92fb9b2e7c4ff3f
     - name: numactl-libs
       version: 2.0.16-4.el8
       hash: 5e9f2effcb4061d84435e7dbbeafd822775cc88f
@@ -2322,20 +2322,20 @@ os:
       version: 2.4.46-21.el8_10
       hash: 009bcb3f60e76ec3478f2417ffcf19bec3844d29
     - name: openssh
-      version: 8.0p1-30.0.1.el8_10
-      hash: 0686364ab0cafc539cfc13b86a2e404f43579117
+      version: 8.0p1-34.0.1.el8_10
+      hash: 0e79b3a7004072b33877b45238209cd68f1bb7fe
     - name: openssh-clients
-      version: 8.0p1-30.0.1.el8_10
-      hash: 86b520026ff7cea49de9cf74d7a5c6d3e0c34f28
+      version: 8.0p1-34.0.1.el8_10
+      hash: b01e914a97945bbf4bdde4da113afd88f77ae176
     - name: openssh-server
-      version: 8.0p1-30.0.1.el8_10
-      hash: af41650e4b1920162a825703b5a7bf10821f8293
+      version: 8.0p1-34.0.1.el8_10
+      hash: 47a499d3557c1eee8e168886c551af3f55b97ab9
     - name: openssl
-      version: 1.1.1k-17.el8_6
-      hash: eafbf6d13baf49627af930776ad6f24e57b829b2
+      version: 1.1.1k-18.el8_6
+      hash: 578a7e45a31c5b9b8936d982969942d43a2dd54e
     - name: openssl-libs
-      version: 1.1.1k-17.el8_6
-      hash: f8d942ba7830516bfbf70c70be2ae73addb640e1
+      version: 1.1.1k-18.el8_6
+      hash: e58d40d67b585b78b2a08aa02b5cdda9c521f802
     - name: openssl-pkcs11
       version: 0.4.10-3.el8
       hash: 06b546533bebb603a7bf88633880658d63f77583
@@ -2367,8 +2367,8 @@ os:
       version: 0.80-4.el8
       hash: 4389e6b1ae5fef8128b9c421dc74af4bc9252da5
     - name: pcre2
-      version: 10.32-3.el8_6
-      hash: 29267d7f470a8702dfbac9c332f33a7fa7803324
+      version: 10.32-4.el8_10
+      hash: 745fa57d4e6a925af4a5afc184cf7543c4639391
     - name: pcre
       version: 8.42-6.el8
       hash: 8b60d9033fcd13fa47e91d76f541134327049cd3
@@ -2391,8 +2391,8 @@ os:
       version: 2.97-3.el8
       hash: de4dffbcc01ed7337b1c97a3392814880dc8cae9
     - name: perl-Errno
-      version: 1.28-423.el8_10
-      hash: ed62ef6c397e6aab72ffc67634f45ad8232edc5b
+      version: 1.28-423.el8_10.1
+      hash: 19d3d3a1a6a76bc2d451e8337f395b258a58567a
     - name: perl-Exporter
       version: 5.72-396.el8
       hash: f0320f38da5b8d30b2dba3bbd04f73838ace1957
@@ -2409,11 +2409,11 @@ os:
       version: 0.074-3.el8
       hash: 8a1d580a62bfca125a0a4b63756052c44d59260b
     - name: perl-interpreter
-      version: 5.26.3-423.el8_10
-      hash: 856be294d21f62b0c8e5bfc0656f123bc5e39512
+      version: 5.26.3-423.el8_10.1
+      hash: af1b3c5e7bbde575f98e08e80507fde5ab5e9390
     - name: perl-IO
-      version: 1.38-423.el8_10
-      hash: 1ab8234929e2bb814b1628bd1ccf14ba2e305906
+      version: 1.38-423.el8_10.1
+      hash: e92eb3eeec9ac55bb7aad493c29c5883952b5876
     - name: perl-IO-Socket-IP
       version: 0.39-5.el8
       hash: ad985ea27946533b759be1a70a8a8d5580945fa7
@@ -2424,11 +2424,11 @@ os:
       version: 3.11-3.el8
       hash: 8ce7d2bc52b2f66626d9b5803c56635c76cc2c29
     - name: perl-libs
-      version: 5.26.3-423.el8_10
-      hash: 51a0757a945b4e007e123d030b1ad2ff6993c8ae
+      version: 5.26.3-423.el8_10.1
+      hash: 88cb6f1898095259f370a136a602d1c20eb76fb7
     - name: perl-macros
-      version: 5.26.3-423.el8_10
-      hash: 377bff8ea456408d1b9fe3914858d15391d07a64
+      version: 5.26.3-423.el8_10.1
+      hash: 88cdd84329a3096a0bb77a00151c0025a584ad21
     - name: perl-MIME-Base64
       version: 3.15-396.el8
       hash: cfe13b9c5c0d3977504a9426ee949da1678317e6
@@ -2493,8 +2493,8 @@ os:
       version: 1.25-396.el8
       hash: 66dc51ed1ce2c09938faa353d2af32cc17c5f0d7
     - name: perl-URI
-      version: 1.73-3.el8
-      hash: 7d64c41eb6ff7367914943408aa9adffa48c7ecd
+      version: 1.73-4.el8_10
+      hash: 86151fecdf237d387a2779d6a5783d07d0a38397
     - name: pigz
       version: 2.4-4.el8
       hash: 322312e732ee2c92d300bc5a88748b39bfcd7355
@@ -2505,8 +2505,8 @@ os:
       version: 0.38.4-4.el8
       hash: fa48e59215038e2c10019ff4f66dcf3d01dec56e
     - name: platform-python
-      version: 3.6.8-78.0.1.el8_10
-      hash: b390385c4f5f6b3c1ba76d227dff74d08c8c6b42
+      version: 3.6.8-79.0.1.el8_10
+      hash: b5c6eced8feb1c14e205d01ddb7f732f0259cbf8
     - name: platform-python-pip
       version: 9.0.3-24.el8
       hash: 43cf4be47abcf15a33e1792a528094bddeb26c73
@@ -2514,17 +2514,17 @@ os:
       version: 39.2.0-9.el8_10
       hash: c3823c1bd15423897ab90d349347ce7c82cffd55
     - name: podman
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: be29427baab6f2a17647558e2ebd6970779f69fd
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 97f5e9e0c3a5212715cf69921ecdecfce4fb2113
     - name: podman-catatonit
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 1ce2b1b0ceb173075e9b2bc50b8570a294aa8d2d
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: c001bb7831effc5ae81c1c90a150a10479c315e4
     - name: podman-gvproxy
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 2809864898267ae58edce310e92ae8cea765cc60
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 751a1fc051b58271e5a18ec2d0f4dd2ef29aa3ae
     - name: podman-plugins
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 00ea6456106ac5a7a650d50236b0bb0fdfc4138d
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 51b0177a901f3e723d28874ca16ce672fdcd9d99
     - name: policycoreutils
       version: 2.9-26.0.1.el8_10
       hash: 68ca7657a1392b41573f4392fe2576c089e8022a
@@ -2532,11 +2532,11 @@ os:
       version: 2.9-26.0.1.el8_10
       hash: 79900b38a5aab0055e85c0e78da22a9d892b9a9a
     - name: polkit
-      version: 0.115-15.0.1.el8_10.2
-      hash: 8cc1fa91b42b9a19dd0c2da02240c5fbd540158a
+      version: 0.115-15.0.1.el8_10.3
+      hash: 0bff155b8d39f7ef951b49627202135c6dfd67f0
     - name: polkit-libs
-      version: 0.115-15.0.1.el8_10.2
-      hash: 1efff138883755ae9131f864561b5457914f63c6
+      version: 0.115-15.0.1.el8_10.3
+      hash: 4e4e73c98401f9b52b55426947ecc6d02f0122cd
     - name: polkit-pkla-compat
       version: 0.1-12.el8
       hash: 23d5a5049266d23867b6ae21e117a04ded8c65c2
@@ -2559,8 +2559,8 @@ os:
       version: 3.1.2-1.0.1.el8_10.1
       hash: dfa742e4ee557ae2a6cd973f99f173119d97dcb0
     - name: python3-bind
-      version: 9.11.36-16.el8_10.14
-      hash: d87aca362f0010e359609a86f5c13c56c94dc7dd
+      version: 9.11.36-18.el8_10
+      hash: d997a7090cf701d8344f53406f4b99ea9c01db51
     - name: python3-gobject-base
       version: 3.28.3-2.el8
       hash: 6f62e42ff19ef002c69d720e8e40c0fe9a21980b
@@ -2571,8 +2571,8 @@ os:
       version: 1.4.6-4.0.1.el8_10
       hash: 05470b6f817efe73f0c665976a992b2876f74695
     - name: python3-libs
-      version: 3.6.8-78.0.1.el8_10
-      hash: cbd868249a63dce88ad51d9f15600f98ff2de0c1
+      version: 3.6.8-79.0.1.el8_10
+      hash: 899fe15a65b51b3f53a6e4e28e43c190b528d42e
     - name: python3-libselinux
       version: 2.9-11.el8_10
       hash: aee9d8bfcb9600d77ff4b5c49a1dfa03ef43590d
@@ -2607,32 +2607,32 @@ os:
       version: 29.0.0-1.el8
       hash: 3c2399dd9eabe741c87db7b94489cef1e5a08d21
     - name: qemu-img
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: ea806cf19db75b108d228eabb80053612ee1f5f5
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 3e31c30f28ff094893c0010d675d27cb27d5a785
     - name: qemu-kvm
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 1f0fe0960ae522744d793f467a6530e3a0d4e569
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 44a919cdbc2a6f69fddf9bf1fc81a2cb09edf0f5
     - name: qemu-kvm-block-curl
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: cc1b9d0269f855757aa443519f1f4c7880ee35cf
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: b94520a5376de8dcb47035624132274cc127d30d
     - name: qemu-kvm-block-gluster
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 44046ca36324d837a05316ad9eea4c4ab7e8f46b
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 7022446e4ea3b022e8986836de0ea0461f0987f5
     - name: qemu-kvm-block-iscsi
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: d7aef3ad6e646a50b8657f3bf23a02dd858c1d6c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: ea3fe971b77d91c1ed9baef801f5245f9e39ffd7
     - name: qemu-kvm-block-rbd
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: bc145a346a5a2d7719d6bb2e37e391ad13103fd1
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 7b66c6af9e4b0b09ec20fcabbdc8cb9b53074bb2
     - name: qemu-kvm-block-ssh
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 3e425bedbb6594b1fb2b5463a7ac6a2863758b7c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 0c0145bf4fd3e51cb79bb021f4d7e9e0f4e37691
     - name: qemu-kvm-common
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 71e445a846b929882c64b9d746af433f6df6d97c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 6343788a180fc09bf63538fb121234c348c186d3
     - name: qemu-kvm-core
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 61e3819213410a2364145d3d6441760669910868
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 93d1f487797f08e0cae408752dfc3033e15f364b
     - name: quota
       version: 4.04-14.el8
       hash: df32144c795f7ac486c2c60e430bb2fbece0ba11
@@ -2646,8 +2646,8 @@ os:
       version: 8.10-0.2.0.1.el8
       hash: 2aeee824a86bb89c5e9ab841a46d3bee10d125f7
     - name: rpcbind
-      version: 1.2.5-10.el8
-      hash: b7ebb54125c43e2258464d6ec18107196a6b9cc7
+      version: 1.2.5-11.el8_10
+      hash: a7ada6fe95b06e0f945d2590be8cb498c98f35ca
     - name: rpm
       version: 4.14.3-32.0.1.el8_10
       hash: 2eab5b427f4dd7a60d7d53bc7530004e75cb5773
@@ -2664,14 +2664,14 @@ os:
       version: 4.14.3-32.0.1.el8_10
       hash: c1bb1eeeb6d549e0c2a30b1a8ad3e45d494a4fef
     - name: runc
-      version: 1.2.9-6.module+el8.10.0+91022+ea2ec71c
-      hash: 7a535008dddb3250cf11ff59d103192251702c76
+      version: 1.2.9-9.module+el8.10.0+91087+698d4460
+      hash: 05b47bfd2ae2f3929bebd6b4a836b49949d35a50
     - name: seabios-bin
-      version: 1.16.0-4.module+el8.10.0+90906+a4794619
-      hash: e1a2c6a8259b671131701b736461e24bd8ff88e6
+      version: 1.16.0-4.module+el8.10.0+91004+a918c063
+      hash: 4d73595a01c9513c4098fcf0f4b9bb33759d74e0
     - name: seavgabios-bin
-      version: 1.16.0-4.module+el8.10.0+90906+a4794619
-      hash: 582b7efb1f3a19c8f460670fad81565c14cf0f23
+      version: 1.16.0-4.module+el8.10.0+91004+a918c063
+      hash: 45db8630a5e6354783f5b54a94c96a72eaf9a9ef
     - name: sed
       version: 4.5-5.el8_10
       hash: 868f5bc55b0a5b551fe634c285f1ccefbc931c95
@@ -2685,8 +2685,8 @@ os:
       version: 2.12.2-9.el8
       hash: 9a4b791e17606aa37f58f254603672d78b8ed358
     - name: sgabios-bin
-      version: 0.20170427git-3.module+el8.10.0+90906+a4794619
-      hash: 1b8848cc81d5600e3fde5f500b9bfe17dc953a6f
+      version: 0.20170427git-3.module+el8.10.0+91004+a918c063
+      hash: e114cf7ca50c70b5e7d9a735d8f88256096b7ebb
     - name: shadow-utils
       version: 4.6-23.el8_10
       hash: e61db07ab1db39b8549d9f581829b65194769d7e
@@ -2700,11 +2700,11 @@ os:
       version: 15.8-4.0.3.el8_10
       hash: 5574f83134b24ab4635feb961bdc26ca99beb1b8
     - name: skopeo
-      version: 1.14.6-4.module+el8.10.0+91022+ea2ec71c
-      hash: 1da399bb28860c58c1387230864180d45ff00d23
+      version: 1.14.6-5.module+el8.10.0+91087+698d4460
+      hash: e342ba3c7dbeea81fe6698baeb486cf7f7a32040
     - name: slirp4netns
-      version: 1.2.3-1.module+el8.10.0+91022+ea2ec71c
-      hash: 356926e9f23c66685fe53470940f3a204919298f
+      version: 1.2.3-1.module+el8.10.0+91087+698d4460
+      hash: 539fba973d2ce6648e3ec8396dad7404c2958011
     - name: snappy
       version: 1.1.8-3.el8
       hash: 0b7eb0df322e1ed39a631a57265b4a37c7be0c00
@@ -2715,26 +2715,26 @@ os:
       version: 3.26.0-21.el8_10
       hash: cb2c146a3fb6546845ad4f7921db358121d0a649
     - name: sudo
-      version: 1.9.5p2-1.0.1.el8_10.5
-      hash: 5434824da67827b7cd558cd45cecfcea6a7d1509
+      version: 1.9.5p2-2.0.1.el8_10
+      hash: 226a8ae4811fbdf07696e482f27ff7233f149c41
     - name: systemd
-      version: 239-82.0.13.el8_10.17
-      hash: d26878b454402e9aae990493dbf07b4b74d1c110
+      version: 239-82.0.13.el8_10.19
+      hash: 49d1e20ed443f148cb8fbb3ad2da1a6879c37c07
     - name: systemd-container
-      version: 239-82.0.13.el8_10.17
-      hash: 295e54171e71a126f931f95b402a9d8c53d242b4
+      version: 239-82.0.13.el8_10.19
+      hash: af1f42f8525f94a177d70e537c8be25cb797ae9f
     - name: systemd-libs
-      version: 239-82.0.13.el8_10.17
-      hash: e05304346b69f8c436a47e0ea8dcecc5346a622b
+      version: 239-82.0.13.el8_10.19
+      hash: 854a76afee4dee80d8c1e211e484ae4bf6141aa9
     - name: systemd-pam
-      version: 239-82.0.13.el8_10.17
-      hash: ebb1f5927752b2bfd9acd8eb57671661c52604b9
+      version: 239-82.0.13.el8_10.19
+      hash: edac8c14450d91ea5a7e10bc58b4bad317db657a
     - name: systemd-udev
-      version: 239-82.0.13.el8_10.17
-      hash: 19dfeec2a57bc2e767935ff90faf3eda0d3c525d
+      version: 239-82.0.13.el8_10.19
+      hash: 0bc61882016ae9f61992289814038856cf5c62a3
     - name: tar
-      version: 1.30-11.el8_10
-      hash: 4456ddfc8b5ad0e02fd071689bd46f7a0051e8a4
+      version: 1.30-13.el8_10
+      hash: d30a375ffc503c091953387798299f432194b17d
     - name: thrift
       version: 0.13.0-2.el8
       hash: 91d6d0c96cac2ebb22c7dd74ee9ea95e55338144
@@ -2751,8 +2751,8 @@ os:
       version: 0.3.15-2.el8
       hash: 178478462a1ced9ef90beb443d9688ee4176fd6c
     - name: tzdata
-      version: 2026c-1.0.1.el8_10
-      hash: f3b60cbb09e6c33254248ae5a0ef6ce2b165d599
+      version: 2026e-1.0.1.el8_10
+      hash: dc4468df57f4f7871f3e2ae3fa69b9fa669fe5c3
     - name: udisks2
       version: 2.9.0-16.el8_10.1
       hash: baf7b91879596382c7001064fbefe6d9d56d9873
@@ -2763,8 +2763,8 @@ os:
       version: 2.32.1-48.0.2.el8_10
       hash: b33045f07a1d03489d4c3d627b540db9b815096a
     - name: vim-minimal
-      version: 8.0.1763-31.0.1.el8_10
-      hash: f0f9119675acb264538ebdf9df26227a8cbdb864
+      version: 8.0.1763-32.0.1.el8_10
+      hash: b579e127fdd3a7486cad3d1a659a2aec4d1d84c3
     - name: virtiofsd
       version: 1.8.0-3.el8
       hash: 7073396201e2ce47e98f5dd5ac28132eb6ab768c
@@ -2787,17 +2787,17 @@ os:
       version: 5.2.4-4.el8_6
       hash: 8c9f3722725416c3c46c4311b7b0b4f9b38d5fc9
     - name: yq
-      version: 4.53.6-1.el8
-      hash: cd86947fddc83bfd47ca33adc54bdbc82c4c8542
+      version: 4.54.1-2.el8
+      hash: 632bf491cfb3539e0c4be3069bdb454513d3472c
     - name: zlib
       version: 1.2.11-25.el8
       hash: 15db679f0556f628821355228706ebaef252f572
   - version: 1.33
     images:
     - image: container-registry.oracle.com/olcne/ock:1.33
-      sha: "sha256:f9331cc2faf882b4b730818bc195b4b159e2a2b426e9b84f53bf9adee7d63395"
+      sha: "sha256:d5310dcbf04b2365f82dbbe878508aa5038cfc0040c66e10c4159bafff22848a"
     - image: container-registry.oracle.com/olcne/ock-ostree:1.33
-      sha: "sha256:9968eadd9d2732847593b5920238803bf838251d2c9359a25db69688d86db406"
+      sha: "sha256:4a082e5dcdb34fef4e1a0dc5a679fbf670343666e8c2218a26b0f137d048bdc4"
     rpms:
     - name: acl
       version: 2.4.0-1.el8_10
@@ -2818,26 +2818,26 @@ os:
       version: 4.4.20-6.el8_10
       hash: 206b8c8d4d04aa54e4579a020caebc6569e8476b
     - name: bind-libs
-      version: 9.11.36-16.el8_10.14
-      hash: 2ac5acb21f192137638739d1e1347843075cfb63
+      version: 9.11.36-18.el8_10
+      hash: c2222f1ecbabb08a00139179100a3c1389af314a
     - name: bind-libs-lite
-      version: 9.11.36-16.el8_10.14
-      hash: 5bf8fcfe8fbc1cfb31349b76cc81679a5cf9d907
+      version: 9.11.36-18.el8_10
+      hash: 3c88c769ba508a8b7f40f5740de68cabf7b3f038
     - name: bind-license
-      version: 9.11.36-16.el8_10.14
-      hash: 219870a5a41c6caf5ee36f76414cbc8cfcd0d29e
+      version: 9.11.36-18.el8_10
+      hash: 0c6b97e635477361a25d5bc0822dd42a8dcee95c
     - name: bind-utils
-      version: 9.11.36-16.el8_10.14
-      hash: 1691c395cef77b5407e06674ab1a5be55e94f55b
+      version: 9.11.36-18.el8_10
+      hash: 0846cfbdf0f7b94969fbfdda4fed5f8277bee68a
     - name: bluez
       version: 5.63-5.el8_10
       hash: 8d254649327c9136960c1b8326362b0cda9cd1e7
     - name: brotli
-      version: 1.0.6-4.el8_10
-      hash: 9cf2bb1fdec6b6996a13724fc45b5b530c0216ae
+      version: 1.0.6-5.el8_10
+      hash: ff627e96644eb65038bc8bbf2bfa9b4e277c5321
     - name: bubblewrap
-      version: 0.4.0-2.el8_10
-      hash: 9a9a6dafab29a4abfc960fe3f546158351e11581
+      version: 0.4.0-3.el8_10
+      hash: a698cb39b414f4b32d14cc150cb8de0e4c15926a
     - name: bzip2
       version: 1.0.6-28.el8_10
       hash: 97d2fdc6e8c9577361d12fe2b541016472fc0187
@@ -2845,8 +2845,8 @@ os:
       version: 1.0.6-28.el8_10
       hash: 2130244aeeef99bfcf809e28aed48786e67ebf30
     - name: ca-certificates
-      version: 2025.2.80_v9.0.304-80.2.el8_10
-      hash: 96520b9db4235cb64413ba2c6f6217c5ae6d09b6
+      version: 2026.2.92_v9.0.319-81.3.el8_10
+      hash: c7733bc7d495e66dc50ee12c2dde626ccbef3045
     - name: checkpolicy
       version: 2.9-1.el8
       hash: 2a511af259e80f15f6a7f800714bc20d86fbf57a
@@ -2860,29 +2860,29 @@ os:
       version: 0.33-3.el8
       hash: 179d6e28df944723ec933c043bf62162eeb688ae
     - name: conmon
-      version: 2.1.10-1.module+el8.10.0+91022+ea2ec71c
-      hash: fea1a28bebc41a401088c4197430bc7432efcd20
+      version: 2.1.10-2.module+el8.10.0+91087+698d4460
+      hash: 0260ab95bd244bc6620bbad63d9c6348887a29f8
     - name: conntrack-tools
       version: 1.4.4-11.el8
       hash: f449880d4254666c8db73c6355eff14f2687f4d6
     - name: containernetworking-cni
-      version: 1.3.0-1.el8
-      hash: 0b777f3cf78a82507da31cc4aebae7466fa01537
+      version: 1.3.1-2.el8
+      hash: 6f69671c8c1792460386b7ec364bba98c0624485
     - name: containernetworking-plugins
-      version: 1.9.0-1.el8
-      hash: aa666a78d224f584e5ce08f451eb662058d43e67
+      version: 1.9.1-2.el8
+      hash: 6d6b4a665cc64d248f60522ae6fe1c55d40ec5fa
     - name: containers-common
-      version: 1-82.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: e6c83b7b10b4525d8ddca6c20ee22da410979cf5
+      version: 1-82.0.1.module+el8.10.0+91087+698d4460
+      hash: 91c0a909e9db2ecf7af55b62ea05d9359b95586c
     - name: container-selinux
-      version: 2.229.0-3.module+el8.10.0+91022+ea2ec71c
-      hash: 44cdf51b8a56679a0c12be7e662b3c5ff4835c4e
+      version: 2.229.0-3.module+el8.10.0+91087+698d4460
+      hash: 25ca9de8fe47ab09edcbfcd37fd1135fcce4b03d
     - name: coreutils
-      version: 8.30-20.0.1.el8_10
-      hash: cb3575056dc21efd5a2da80285ea452e4cb757aa
+      version: 8.30-21.0.1.el8_10
+      hash: 8478e59a318b6ca8e4c2133eeda712d8beaeb839
     - name: coreutils-common
-      version: 8.30-20.0.1.el8_10
-      hash: 55c88dc06a85f8d5fb0f7d9cdd670e36b47be015
+      version: 8.30-21.0.1.el8_10
+      hash: 16dcbbc0e3cb2d046890ac2944296b9b73b6de1b
     - name: cpio
       version: 2.12-11.el8
       hash: aacdaabc96225772435ee869a68b895fdbd68d3e
@@ -2893,14 +2893,14 @@ os:
       version: 2.9.6-15.el8
       hash: ef9ba11048332bcac92301ec9a6b1a2fe0a0998d
     - name: cri-o
-      version: 1.33.13-1.el8
-      hash: 4637c362945b2569b5887d37b381dc0fc19e34ce
+      version: 1.33.13-2.el8
+      hash: 63be654cba6019a5530f8b3c99ba3270d7d5f5e4
     - name: cri-tools
       version: 1.33.0-1.el8
       hash: dae70d12efd887e02b1a00903d348491e453a4b8
     - name: criu
-      version: 3.18-5.module+el8.10.0+91022+ea2ec71c
-      hash: 273e5298bfa6aafbd76f1fc766c53a1d8b29017c
+      version: 3.18-5.module+el8.10.0+91087+698d4460
+      hash: 11ecb638910ef11e34cc595cd0ba9898f9fbdd13
     - name: crypto-policies
       version: 20230731-1.git3177e06.el8
       hash: 040329ad382ec2fbadc0cbf95d0ad6c4ab78233c
@@ -2911,8 +2911,8 @@ os:
       version: 2.3.7-7.el8
       hash: 7ef15bc53560b4e1964013ebce170778eaf05cfa
     - name: curl
-      version: 7.61.1-34.el8_10.13
-      hash: 94afc92b9c20875dee2b8a57a53c9336937645b9
+      version: 7.61.1-34.el8_10.18
+      hash: 9bf9ddf11405751237a6fcada52ed82a9990459b
     - name: cyrus-sasl-lib
       version: 2.1.27-6.el8_5
       hash: bff5133a48a1a70fda2ec757a382ec234fe675f2
@@ -3001,8 +3001,8 @@ os:
       version: 5.13-2.el8
       hash: 8779b6a7d0cee1027f44f927acebd3905e354851
     - name: expat
-      version: 2.5.0-2.el8_10.2
-      hash: 5d551f914818b9dc2549884b120b7a0e1c956841
+      version: 2.5.0-6.el8_10
+      hash: 14fc683fab51c761c543f591d29919aefd3eb4bb
     - name: file
       version: 5.33-27.el8_10
       hash: bad952a428f6325e86ba1f1944cd4cab5c6db8db
@@ -3040,14 +3040,14 @@ os:
       version: 2.9.7-19.0.1.el8
       hash: e0852225d5ae346b65c27219fb6f4bbf8454f102
     - name: fuse-overlayfs
-      version: 1.13-1.module+el8.10.0+91022+ea2ec71c
-      hash: 3158cead3aec0029bed1c3db4a606476625671fb
+      version: 1.13-1.module+el8.10.0+91087+698d4460
+      hash: c8edb60cbb86e28339c0af5847b1b947f0bfda91
     - name: fwupd
       version: 2.1.6-1.0.1.el8_10
       hash: b8a0532c44d7e819d758b89a75a9bbbfd178bb7a
     - name: gawk
-      version: 4.2.1-4.el8
-      hash: 0db6ddfa7cd5ab5717cc51cf5057b12ae3ee36bb
+      version: 4.2.1-5.el8_10
+      hash: 4fe15f4464f413c440789a9e2566f7984e8a4341
     - name: gdbm
       version: 1.18-2.el8
       hash: 7b01b089ecf46ab078a5007510ffde7ff9ee9800
@@ -3073,17 +3073,17 @@ os:
       version: 2.56.4-178.el8_10
       hash: 0680cfed12c6492866f2faad0c894ace5c8958a1
     - name: glibc
-      version: 2.28-251.0.5.el8_10.40
-      hash: 6f2b0018eaa436fd35f1c158f02c2c969fbe2db8
+      version: 2.28-251.0.5.el8_10.48
+      hash: f86d43137ea81baf420ec20a5c62b38db237e9e1
     - name: glibc-all-langpacks
-      version: 2.28-251.0.5.el8_10.40
-      hash: d11a8b1655e28d18581ece92ee161c85dea8ba51
+      version: 2.28-251.0.5.el8_10.48
+      hash: 48e840dc8b0c3ffcad61447ee5021431fa773aff
     - name: glibc-common
-      version: 2.28-251.0.5.el8_10.40
-      hash: 5b7a1364cbc92cec4f0766e0890b1116d1bb8a99
+      version: 2.28-251.0.5.el8_10.48
+      hash: 63a6853e4728e8055c91b7b5ccedf0bbd1c5a8f0
     - name: glibc-gconv-extra
-      version: 2.28-251.0.5.el8_10.40
-      hash: a866213f3382221a5a1187aada1f29bb2428521e
+      version: 2.28-251.0.5.el8_10.48
+      hash: 718803d78d80874fabc9bd849a4ed697c72a8b17
     - name: glusterfs
       version: 6.0-56.4.el8
       hash: 2d3a34335151f72dc779b0c34fe9e840310d0e87
@@ -3106,11 +3106,11 @@ os:
       version: 2.2.20-4.el8_10
       hash: 9cc776098a9a1b21b9b2a7621e678a49924568b8
     - name: gnutls
-      version: 3.6.16-8.el8_10.6
-      hash: 37e7b419631ba7c5d3cfa095b5893e89d62d85b2
+      version: 3.6.16-8.0.1.el8_10.6
+      hash: 9b52f963e14cdb82e562ba16c1e3a1bd4e8b23e1
     - name: gobject-introspection
-      version: 1.56.1-1.el8
-      hash: 17fc169f554479e5e90e3dd139d4e9905e3cca69
+      version: 1.56.1-2.el8_10
+      hash: 5d2c9727e116c42417068385a7222ccb1a401aa7
     - name: gpgme
       version: 1.13.1-12.el8
       hash: 0e2f5939ca60edb5ecf44397132b047e80a07cc0
@@ -3121,23 +3121,23 @@ os:
       version: 1.22.3-18.el8
       hash: ddcce88fba6e3b57058b83fc9b4c0f939312bd74
     - name: grub2-common
-      version: 2.02-170.0.1.el8_10.2
-      hash: fdd9fd9d442271d806ec5037cabab6470317a6b0
+      version: 2.02-170.0.2.el8_10.3
+      hash: d961936d38be5fa896d14d47aa83d713f568f3c0
     - name: grub2-efi-x64
-      version: 2.02-170.0.1.el8_10.2
-      hash: 5ab918a11a7fc8f3ff42db9578c705f4455224aa
+      version: 2.02-170.0.2.el8_10.3
+      hash: 53010fe39ba4ee284a682e1317419a8ebb1d7eb0
     - name: grub2-tools
-      version: 2.02-170.0.1.el8_10.2
-      hash: 8407601a5321cc6dc4dbfe466cf358c5832f5f5a
+      version: 2.02-170.0.2.el8_10.3
+      hash: fdf77c7350c63fb37b9bc20aacdeea366e6e1109
     - name: grub2-tools-efi
-      version: 2.02-170.0.1.el8_10.2
-      hash: 4d9a389907bf1ec8cf53350eb0d28cccdfa4529c
+      version: 2.02-170.0.2.el8_10.3
+      hash: d2367fcb6cf5c7c953538bc36984433f1310e6e2
     - name: grub2-tools-extra
-      version: 2.02-170.0.1.el8_10.2
-      hash: 9924607726ebbfe11ee71e86fb582cc724b18170
+      version: 2.02-170.0.2.el8_10.3
+      hash: b961b9014e95040b81a6b9a7d61b4acac572938a
     - name: grub2-tools-minimal
-      version: 2.02-170.0.1.el8_10.2
-      hash: 28f827e8911cc428066bee4dad7b9b3e69a2a194
+      version: 2.02-170.0.2.el8_10.3
+      hash: 61b79fb943b958f7df9982ef1ac2494112d4a1a3
     - name: grubby
       version: 8.40-51.0.1.el8_10
       hash: be50682e5da1c689b82a11f4f6a459770c2f38bd
@@ -3193,11 +3193,11 @@ os:
       version: 1.9.2-1.el8
       hash: 3dbbd0695f014615e313bcfa4cf42841cd064bb9
     - name: iscsi-initiator-utils
-      version: 6.2.1.4-9.git095f59c.0.3.el8_10
-      hash: 37fb28f6527c9e7182728ea9a1178fc276821fe0
+      version: 6.2.1.4-9.git095f59c.0.4.el8_10
+      hash: 252550d174bc83fa8e4a543092a659a80e0717e9
     - name: iscsi-initiator-utils-iscsiuio
-      version: 6.2.1.4-9.git095f59c.0.3.el8_10
-      hash: eac11103280a949b69c955a6bf4a871b09af668c
+      version: 6.2.1.4-9.git095f59c.0.4.el8_10
+      hash: 8812b652c40820f86af58d947fbd7392b10727f6
     - name: isns-utils-libs
       version: 0.99-1.el8_10.1
       hash: 17ad7b98fff85f82273dd65cc1eb921a6afb69b3
@@ -3214,29 +3214,29 @@ os:
       version: 1.4.4-1.el8
       hash: 6e8b3766026f2799ad5950928157c578ed7f3043
     - name: kata-containers
-      version: 4.1.0-1.el8
-      hash: f6e01ca2ada88a887d8be5fd129364937d656bd2
+      version: 4.2.0-1.el8
+      hash: 45ba2954e0167df0a8686de64f28f451289f8f4e
     - name: kbd
-      version: 2.0.4-11.el8
-      hash: 492bae89c6578ae81138d84b2554ad9eb2029671
+      version: 2.0.4-11.el8_10.1
+      hash: 84f953f8b2958791b24107885935efe0caa536c9
     - name: kbd-legacy
-      version: 2.0.4-11.el8
-      hash: b1f4e379f48e461770944f125525da201e442ec9
+      version: 2.0.4-11.el8_10.1
+      hash: e8be7381649391d310d3d3359a16df7794716339
     - name: kbd-misc
-      version: 2.0.4-11.el8
-      hash: b32b2c66424a7878247b59c1136a236208275852
+      version: 2.0.4-11.el8_10.1
+      hash: bd717c3e90fe7c6ae01946f0fb088a1e2234bf37
     - name: keepalived
       version: 2.1.5-11.el8_10
       hash: 5400aeaf1e576e9fb06198645bbc6f553fb74d67
     - name: kernel-uek-container
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: 5ef26e527779868f111e01fc2710088fbfced4ee
+      version: 5.15.0-326.222.4.el8uek
+      hash: cdca71d71d5029271e29b513ae8da1c3a54ab3fd
     - name: kernel-uek-core
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: 1416102e8ad8e0e6d30a85f7e3184dee0682f186
+      version: 5.15.0-326.222.4.el8uek
+      hash: feaafd5caeea26af71a4faf720c64c8682d33959
     - name: kernel-uek-modules
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: af71847c4f3cc803f9217b6416d023bfa9813d54
+      version: 5.15.0-326.222.4.el8uek
+      hash: 1041c1a29babcaa10e15b54b059040b9ae220b69
     - name: keyutils
       version: 1.5.10-9.0.1.el8
       hash: 2ee69624fc08a8d724049b6520050d5b4b2ab5af
@@ -3256,17 +3256,17 @@ os:
       version: 1.18.2-34.0.1.el8_10
       hash: d1fdf75da7d5740dec069195eb04c553938cb35e
     - name: kubeadm
-      version: 1.33.13-1.el8
-      hash: aad056118a9dc9e81288f23f7c78ab8d77ab8d10
+      version: 1.33.13-2.el8
+      hash: 7341fb1b0fa12469918576b2a2701004c2ac1278
     - name: kubectl
-      version: 1.33.13-1.el8
-      hash: 69c5b009cb0d078eaaad27dc8644cb86e49a1947
+      version: 1.33.13-2.el8
+      hash: 0fb7d4b4b71bc85245739d5c599b674b69ef2d96
     - name: kubelet
-      version: 1.33.13-1.el8
-      hash: e58875fd6fca15050e3743d9465277249db55c27
+      version: 1.33.13-2.el8
+      hash: 72d0e178074f23c0c12b5e45cb4c1cc65eecaec9
     - name: kubernetes-imgs
-      version: 1.33.13-1.el8
-      hash: 87d772e77d60519508c2fc303de7094bbcad63ef
+      version: 1.33.13-2.el8
+      hash: 928e7092423a94a1b3870730cc1b72da085f76a9
     - name: less
       version: 530-3.el8_10
       hash: 9757a46a9d1667093f4e018af15e0a5b1cb41535
@@ -3340,8 +3340,8 @@ os:
       version: 0.6.12-4.el8_2.1
       hash: d97c04798cd504df6acbe28f1ced1b19c6231616
     - name: libcurl
-      version: 7.61.1-34.el8_10.13
-      hash: 8ead890160d58cb60d1a2fc1078f61b842396714
+      version: 7.61.1-34.el8_10.18
+      hash: b638643620d493b3fc0f3ddc3472cc8971b043f2
     - name: libdb
       version: 5.3.28-42.0.1.el8_4
       hash: 93d98ec64ffb968a5d16e8d902b4541ec394be28
@@ -3358,8 +3358,8 @@ os:
       version: 4.24-6.el8
       hash: 2ecec90e447767984c44d5bfe9eae52be627eeb4
     - name: libevent
-      version: 2.1.8-5.el8
-      hash: c4ade184aa910e3c8bbecc1bdf0789ce7cdc4537
+      version: 2.1.8-11.el8_10
+      hash: 8c967edd5580c28400dbf179e7ff62cfbda3b76d
     - name: libfdisk
       version: 2.32.1-48.0.2.el8_10
       hash: be6fe3a89649d94305622dac34daa7cd9414de1d
@@ -3370,14 +3370,14 @@ os:
       version: 3.1-24.el8
       hash: 2e418a4a80aa310d6dc8d435ee3dea8193cde402
     - name: libgcc
-      version: 8.5.0-28.0.1.el8_10
-      hash: e825bcf1742e4df18c6a608ac8f2d0d42d0c2c87
+      version: 8.5.0-30.0.1.el8_10
+      hash: 589c0453394b252298b73005487e427a00629f57
     - name: libgcrypt
       version: 1.8.5-8.el8_10
       hash: 43a56d7a4a80d8cb87cfeadc75e22ede97c74214
     - name: libgomp
-      version: 8.5.0-28.0.1.el8_10
-      hash: 50db9742b0373f64c03cebec2a125f179b72ac44
+      version: 8.5.0-30.0.1.el8_10
+      hash: de0df262cfe4be58bc0ec3cceb1653596f5f7aed
     - name: libgpg-error
       version: 1.31-1.el8
       hash: 9189c6fb1b5038c206a9f310b29dcf63c7b6f8a6
@@ -3394,14 +3394,14 @@ os:
       version: 1.3.1-40.el8
       hash: 731e73b6b1f7485e4e36269a4da46b85c6b8fa84
     - name: libiscsi
-      version: 1.18.0-8.module+el8.10.0+90906+a4794619
-      hash: 41388aef99989e77457305944eb4a273e7b1b04b
+      version: 1.18.0-8.module+el8.10.0+91004+a918c063
+      hash: d976e90bb6808f1c7e721e01ec4563f239f03ec8
     - name: libkcapi
-      version: 1.4.0-2.0.1.el8
-      hash: 977deeb100e4186b0e472005cd7b0aa0919f933e
+      version: 1.4.0-3.0.1.el8_10
+      hash: c09889e81f76a2e734eeeec3c8e20464c0c4033e
     - name: libkcapi-hmaccalc
-      version: 1.4.0-2.0.1.el8
-      hash: 420a7e44d2d324811d55bc4eeef66bc43e59b971
+      version: 1.4.0-3.0.1.el8_10
+      hash: a2b2023ae8e2bad65ddcfcc8757a371e6ba1c9bc
     - name: libksba
       version: 1.3.5-9.el8_7
       hash: f3a270f6656be71d89bee333b9eba3e3f26ca39c
@@ -3457,8 +3457,8 @@ os:
       version: 0.2.1-40.el8
       hash: 570a00da2a628e56f2ec35ba77c6051b59b6e47d
     - name: libpcap
-      version: 1.9.1-5.el8
-      hash: 54b9b03b0908b585737d3f8125b53ad71dcc5f39
+      version: 1.9.1-6.el8_10
+      hash: 64beef6f0b0c6454b1e003fe23adcd3f1bfb56d7
     - name: libpciaccess
       version: 0.14-1.el8
       hash: 58baa15cf6a17786a04b0b080f86ede31982072d
@@ -3517,8 +3517,8 @@ os:
       version: 2.11-5.el8
       hash: 7abfe541f9bcc93d10d9a38212643c69e6b8091c
     - name: libslirp
-      version: 4.4.0-2.module+el8.10.0+91022+ea2ec71c
-      hash: cea516080c05e5e202d9bc608bf84f57ae7df82f
+      version: 4.4.0-2.module+el8.10.0+91087+698d4460
+      hash: 34f2a686769ce1ef9599accec2507665474b1f4e
     - name: libsmartcols
       version: 2.32.1-48.0.2.el8_10
       hash: 3b7ed78edce8015eb0f33061bb773e69d58034d1
@@ -3535,8 +3535,8 @@ os:
       version: 0.9.6-17.el8_10
       hash: 9185cbd4a3f4a38bc6c1ce6fdf773f0fc4b0bfd4
     - name: libstdc++
-      version: 8.5.0-28.0.1.el8_10
-      hash: f69b44dc6db10920d1b0cc04f62aacd41cfcec3e
+      version: 8.5.0-30.0.1.el8_10
+      hash: ef8a845b0cb0ecc02be49cce4e91a17336e27c93
     - name: libtasn1
       version: 4.13-6.el8_10
       hash: 39caae0df26b9eadc17fe62bd1b79b940c0ed56e
@@ -3577,8 +3577,8 @@ os:
       version: 0.9.1-1.el8
       hash: c8f68b43b05e97f7815d3d37c083eedcea68197b
     - name: libxml2
-      version: 2.9.7-21.el8_10.7
-      hash: 4ce505081e668992b889d3f6f21aa7459b5cfc8c
+      version: 2.9.7-21.el8_10.10
+      hash: 36b091ebe0e179bd0c84d63eab2544cdfb45076e
     - name: libxmlb
       version: 0.3.28-2.el8_10
       hash: 71c0dfee46f08321dcc4477609b39e860c2a354c
@@ -3589,11 +3589,11 @@ os:
       version: 1.4.4-1.0.1.el8
       hash: fbcfddfd6315d835986727e279f02d1c8cb0081c
     - name: linux-firmware
-      version: 20260615-999.48.gite7eb98af.el8
-      hash: 6524849c22974e2cbc7ed057521af9f0d8abc273
+      version: 20261001-999.50.git965ee9b6.el8
+      hash: a24dcc2dd59b7b9d876b7b0ccbe8081c8a749cfa
     - name: linux-firmware-core
-      version: 20260615-999.48.gite7eb98af.el8
-      hash: 689b925313abe5be2023a7073477bc49a86ea191
+      version: 20261001-999.50.git965ee9b6.el8
+      hash: d33065b997cd74846dec3104c4ba30c6ef9fd273
     - name: lm_sensors-libs
       version: 3.4.0-23.20180522git70f7e08.el8
       hash: b31ff3a554604a43d66773ee3bae702aae5a6d83
@@ -3619,14 +3619,14 @@ os:
       version: 2.08-14.el8
       hash: b8473630bf347774a05efa06698e0938ce7fa8a1
     - name: mariadb-connector-c
-      version: 3.1.11-2.el8_3
-      hash: 0b4c7b3be49a90c3ec2d63e01b936c068d19042b
+      version: 3.1.11-3.el8_10
+      hash: ebdbcf7a5e84afeb0353e6b1c828c16e3780f6d4
     - name: mariadb-connector-c-config
-      version: 3.1.11-2.el8_3
-      hash: 3e367a200ed42ab2e5f5cb8fd3156546241bccaa
+      version: 3.1.11-3.el8_10
+      hash: bc7d51c7a8a9299bd6bbece6193b9eaec5f43cde
     - name: mdadm
-      version: 4.2-19.0.5.el8_10
-      hash: 5048d133b7c19a4be7bad7e64b5f1929786c96f5
+      version: 4.2-20.0.1.el8_10
+      hash: f832751a56b96c5dbaa2e887c2e5e29ba99cc74f
     - name: memstrack
       version: 0.2.5-2.el8
       hash: 90010ed5d5cb80a352fe6924fcd69465bbd287aa
@@ -3685,26 +3685,26 @@ os:
       version: 1.5-4.el8
       hash: 8a54f7cfb9952309fb057b7465170c7a951a175c
     - name: nspr
-      version: 4.36.0-2.el8_10
-      hash: d6e6b7d1f475e873c4edd0fd957a1ed1bcd85398
+      version: 4.39.0-3.el8_10
+      hash: 3bdb697b2bbb0fdb338243583c42ad35034df71f
     - name: nss
-      version: 3.112.0-8.el8_10
-      hash: 92aa95230569cb874b7a86aa6df8691a68015f22
+      version: 3.124.0-5.el8_10
+      hash: bd8c27f192429d641955dd58d3926e1e6409bd88
     - name: nss-altfiles
       version: 2.18.1-12.el8
       hash: 256767272ffafaa32571b89375feb6fc3c34fa7f
     - name: nss-softokn
-      version: 3.112.0-8.el8_10
-      hash: 0b4bb1d226ba75e58e1ca7ac20a45f248b9cd0bd
+      version: 3.124.0-5.el8_10
+      hash: 6048b1e9287d2f8e77e757a3b9e2ccdc34773f2b
     - name: nss-softokn-freebl
-      version: 3.112.0-8.el8_10
-      hash: 5a5189b0bfa5bbff701ec28429cc80628a079aad
+      version: 3.124.0-5.el8_10
+      hash: fb3d926e9fcdaf5b3907b03e95400ce2a5025b20
     - name: nss-sysinit
-      version: 3.112.0-8.el8_10
-      hash: bbf6eba1f8542044b75eff42e1b7093e037916db
+      version: 3.124.0-5.el8_10
+      hash: e9311ffdb0b6d63e647afff7364ad396b6c67e9f
     - name: nss-util
-      version: 3.112.0-8.el8_10
-      hash: b4539f4d15e3f0b4502f1a86b0a7ce8c73009686
+      version: 3.124.0-5.el8_10
+      hash: b98be107a91f392fdfd4f701c92fb9b2e7c4ff3f
     - name: numactl-libs
       version: 2.0.16-4.el8
       hash: 5e9f2effcb4061d84435e7dbbeafd822775cc88f
@@ -3718,20 +3718,20 @@ os:
       version: 2.4.46-21.el8_10
       hash: 009bcb3f60e76ec3478f2417ffcf19bec3844d29
     - name: openssh
-      version: 8.0p1-30.0.1.el8_10
-      hash: 0686364ab0cafc539cfc13b86a2e404f43579117
+      version: 8.0p1-34.0.1.el8_10
+      hash: 0e79b3a7004072b33877b45238209cd68f1bb7fe
     - name: openssh-clients
-      version: 8.0p1-30.0.1.el8_10
-      hash: 86b520026ff7cea49de9cf74d7a5c6d3e0c34f28
+      version: 8.0p1-34.0.1.el8_10
+      hash: b01e914a97945bbf4bdde4da113afd88f77ae176
     - name: openssh-server
-      version: 8.0p1-30.0.1.el8_10
-      hash: af41650e4b1920162a825703b5a7bf10821f8293
+      version: 8.0p1-34.0.1.el8_10
+      hash: 47a499d3557c1eee8e168886c551af3f55b97ab9
     - name: openssl
-      version: 1.1.1k-17.el8_6
-      hash: eafbf6d13baf49627af930776ad6f24e57b829b2
+      version: 1.1.1k-18.el8_6
+      hash: 578a7e45a31c5b9b8936d982969942d43a2dd54e
     - name: openssl-libs
-      version: 1.1.1k-17.el8_6
-      hash: f8d942ba7830516bfbf70c70be2ae73addb640e1
+      version: 1.1.1k-18.el8_6
+      hash: e58d40d67b585b78b2a08aa02b5cdda9c521f802
     - name: openssl-pkcs11
       version: 0.4.10-3.el8
       hash: 06b546533bebb603a7bf88633880658d63f77583
@@ -3763,8 +3763,8 @@ os:
       version: 0.80-4.el8
       hash: 4389e6b1ae5fef8128b9c421dc74af4bc9252da5
     - name: pcre2
-      version: 10.32-3.el8_6
-      hash: 29267d7f470a8702dfbac9c332f33a7fa7803324
+      version: 10.32-4.el8_10
+      hash: 745fa57d4e6a925af4a5afc184cf7543c4639391
     - name: pcre
       version: 8.42-6.el8
       hash: 8b60d9033fcd13fa47e91d76f541134327049cd3
@@ -3787,8 +3787,8 @@ os:
       version: 2.97-3.el8
       hash: de4dffbcc01ed7337b1c97a3392814880dc8cae9
     - name: perl-Errno
-      version: 1.28-423.el8_10
-      hash: ed62ef6c397e6aab72ffc67634f45ad8232edc5b
+      version: 1.28-423.el8_10.1
+      hash: 19d3d3a1a6a76bc2d451e8337f395b258a58567a
     - name: perl-Exporter
       version: 5.72-396.el8
       hash: f0320f38da5b8d30b2dba3bbd04f73838ace1957
@@ -3805,11 +3805,11 @@ os:
       version: 0.074-3.el8
       hash: 8a1d580a62bfca125a0a4b63756052c44d59260b
     - name: perl-interpreter
-      version: 5.26.3-423.el8_10
-      hash: 856be294d21f62b0c8e5bfc0656f123bc5e39512
+      version: 5.26.3-423.el8_10.1
+      hash: af1b3c5e7bbde575f98e08e80507fde5ab5e9390
     - name: perl-IO
-      version: 1.38-423.el8_10
-      hash: 1ab8234929e2bb814b1628bd1ccf14ba2e305906
+      version: 1.38-423.el8_10.1
+      hash: e92eb3eeec9ac55bb7aad493c29c5883952b5876
     - name: perl-IO-Socket-IP
       version: 0.39-5.el8
       hash: ad985ea27946533b759be1a70a8a8d5580945fa7
@@ -3820,11 +3820,11 @@ os:
       version: 3.11-3.el8
       hash: 8ce7d2bc52b2f66626d9b5803c56635c76cc2c29
     - name: perl-libs
-      version: 5.26.3-423.el8_10
-      hash: 51a0757a945b4e007e123d030b1ad2ff6993c8ae
+      version: 5.26.3-423.el8_10.1
+      hash: 88cb6f1898095259f370a136a602d1c20eb76fb7
     - name: perl-macros
-      version: 5.26.3-423.el8_10
-      hash: 377bff8ea456408d1b9fe3914858d15391d07a64
+      version: 5.26.3-423.el8_10.1
+      hash: 88cdd84329a3096a0bb77a00151c0025a584ad21
     - name: perl-MIME-Base64
       version: 3.15-396.el8
       hash: cfe13b9c5c0d3977504a9426ee949da1678317e6
@@ -3889,8 +3889,8 @@ os:
       version: 1.25-396.el8
       hash: 66dc51ed1ce2c09938faa353d2af32cc17c5f0d7
     - name: perl-URI
-      version: 1.73-3.el8
-      hash: 7d64c41eb6ff7367914943408aa9adffa48c7ecd
+      version: 1.73-4.el8_10
+      hash: 86151fecdf237d387a2779d6a5783d07d0a38397
     - name: pigz
       version: 2.4-4.el8
       hash: 322312e732ee2c92d300bc5a88748b39bfcd7355
@@ -3901,8 +3901,8 @@ os:
       version: 0.38.4-4.el8
       hash: fa48e59215038e2c10019ff4f66dcf3d01dec56e
     - name: platform-python
-      version: 3.6.8-78.0.1.el8_10
-      hash: b390385c4f5f6b3c1ba76d227dff74d08c8c6b42
+      version: 3.6.8-79.0.1.el8_10
+      hash: b5c6eced8feb1c14e205d01ddb7f732f0259cbf8
     - name: platform-python-pip
       version: 9.0.3-24.el8
       hash: 43cf4be47abcf15a33e1792a528094bddeb26c73
@@ -3910,17 +3910,17 @@ os:
       version: 39.2.0-9.el8_10
       hash: c3823c1bd15423897ab90d349347ce7c82cffd55
     - name: podman
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: be29427baab6f2a17647558e2ebd6970779f69fd
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 97f5e9e0c3a5212715cf69921ecdecfce4fb2113
     - name: podman-catatonit
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 1ce2b1b0ceb173075e9b2bc50b8570a294aa8d2d
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: c001bb7831effc5ae81c1c90a150a10479c315e4
     - name: podman-gvproxy
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 2809864898267ae58edce310e92ae8cea765cc60
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 751a1fc051b58271e5a18ec2d0f4dd2ef29aa3ae
     - name: podman-plugins
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 00ea6456106ac5a7a650d50236b0bb0fdfc4138d
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 51b0177a901f3e723d28874ca16ce672fdcd9d99
     - name: policycoreutils
       version: 2.9-26.0.1.el8_10
       hash: 68ca7657a1392b41573f4392fe2576c089e8022a
@@ -3955,8 +3955,8 @@ os:
       version: 3.1.2-1.0.1.el8_10.1
       hash: dfa742e4ee557ae2a6cd973f99f173119d97dcb0
     - name: python3-bind
-      version: 9.11.36-16.el8_10.14
-      hash: d87aca362f0010e359609a86f5c13c56c94dc7dd
+      version: 9.11.36-18.el8_10
+      hash: d997a7090cf701d8344f53406f4b99ea9c01db51
     - name: python3-gobject-base
       version: 3.28.3-2.el8
       hash: 6f62e42ff19ef002c69d720e8e40c0fe9a21980b
@@ -3967,8 +3967,8 @@ os:
       version: 1.4.6-4.0.1.el8_10
       hash: 05470b6f817efe73f0c665976a992b2876f74695
     - name: python3-libs
-      version: 3.6.8-78.0.1.el8_10
-      hash: cbd868249a63dce88ad51d9f15600f98ff2de0c1
+      version: 3.6.8-79.0.1.el8_10
+      hash: 899fe15a65b51b3f53a6e4e28e43c190b528d42e
     - name: python3-libselinux
       version: 2.9-11.el8_10
       hash: aee9d8bfcb9600d77ff4b5c49a1dfa03ef43590d
@@ -4003,32 +4003,32 @@ os:
       version: 29.0.0-1.el8
       hash: 3c2399dd9eabe741c87db7b94489cef1e5a08d21
     - name: qemu-img
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: ea806cf19db75b108d228eabb80053612ee1f5f5
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 3e31c30f28ff094893c0010d675d27cb27d5a785
     - name: qemu-kvm
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 1f0fe0960ae522744d793f467a6530e3a0d4e569
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 44a919cdbc2a6f69fddf9bf1fc81a2cb09edf0f5
     - name: qemu-kvm-block-curl
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: cc1b9d0269f855757aa443519f1f4c7880ee35cf
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: b94520a5376de8dcb47035624132274cc127d30d
     - name: qemu-kvm-block-gluster
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 44046ca36324d837a05316ad9eea4c4ab7e8f46b
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 7022446e4ea3b022e8986836de0ea0461f0987f5
     - name: qemu-kvm-block-iscsi
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: d7aef3ad6e646a50b8657f3bf23a02dd858c1d6c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: ea3fe971b77d91c1ed9baef801f5245f9e39ffd7
     - name: qemu-kvm-block-rbd
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: bc145a346a5a2d7719d6bb2e37e391ad13103fd1
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 7b66c6af9e4b0b09ec20fcabbdc8cb9b53074bb2
     - name: qemu-kvm-block-ssh
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 3e425bedbb6594b1fb2b5463a7ac6a2863758b7c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 0c0145bf4fd3e51cb79bb021f4d7e9e0f4e37691
     - name: qemu-kvm-common
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 71e445a846b929882c64b9d746af433f6df6d97c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 6343788a180fc09bf63538fb121234c348c186d3
     - name: qemu-kvm-core
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 61e3819213410a2364145d3d6441760669910868
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 93d1f487797f08e0cae408752dfc3033e15f364b
     - name: quota
       version: 4.04-14.el8
       hash: df32144c795f7ac486c2c60e430bb2fbece0ba11
@@ -4042,8 +4042,8 @@ os:
       version: 8.10-0.2.0.1.el8
       hash: 2aeee824a86bb89c5e9ab841a46d3bee10d125f7
     - name: rpcbind
-      version: 1.2.5-10.el8
-      hash: b7ebb54125c43e2258464d6ec18107196a6b9cc7
+      version: 1.2.5-11.el8_10
+      hash: a7ada6fe95b06e0f945d2590be8cb498c98f35ca
     - name: rpm
       version: 4.14.3-32.0.1.el8_10
       hash: 2eab5b427f4dd7a60d7d53bc7530004e75cb5773
@@ -4060,14 +4060,14 @@ os:
       version: 4.14.3-32.0.1.el8_10
       hash: c1bb1eeeb6d549e0c2a30b1a8ad3e45d494a4fef
     - name: runc
-      version: 1.2.9-6.module+el8.10.0+91022+ea2ec71c
-      hash: 7a535008dddb3250cf11ff59d103192251702c76
+      version: 1.2.9-9.module+el8.10.0+91087+698d4460
+      hash: 05b47bfd2ae2f3929bebd6b4a836b49949d35a50
     - name: seabios-bin
-      version: 1.16.0-4.module+el8.10.0+90906+a4794619
-      hash: e1a2c6a8259b671131701b736461e24bd8ff88e6
+      version: 1.16.0-4.module+el8.10.0+91004+a918c063
+      hash: 4d73595a01c9513c4098fcf0f4b9bb33759d74e0
     - name: seavgabios-bin
-      version: 1.16.0-4.module+el8.10.0+90906+a4794619
-      hash: 582b7efb1f3a19c8f460670fad81565c14cf0f23
+      version: 1.16.0-4.module+el8.10.0+91004+a918c063
+      hash: 45db8630a5e6354783f5b54a94c96a72eaf9a9ef
     - name: sed
       version: 4.5-5.el8_10
       hash: 868f5bc55b0a5b551fe634c285f1ccefbc931c95
@@ -4081,8 +4081,8 @@ os:
       version: 2.12.2-9.el8
       hash: 9a4b791e17606aa37f58f254603672d78b8ed358
     - name: sgabios-bin
-      version: 0.20170427git-3.module+el8.10.0+90906+a4794619
-      hash: 1b8848cc81d5600e3fde5f500b9bfe17dc953a6f
+      version: 0.20170427git-3.module+el8.10.0+91004+a918c063
+      hash: e114cf7ca50c70b5e7d9a735d8f88256096b7ebb
     - name: shadow-utils
       version: 4.6-23.el8_10
       hash: e61db07ab1db39b8549d9f581829b65194769d7e
@@ -4096,11 +4096,11 @@ os:
       version: 15.8-4.0.3.el8_10
       hash: 5574f83134b24ab4635feb961bdc26ca99beb1b8
     - name: skopeo
-      version: 1.14.6-4.module+el8.10.0+91022+ea2ec71c
-      hash: 1da399bb28860c58c1387230864180d45ff00d23
+      version: 1.14.6-5.module+el8.10.0+91087+698d4460
+      hash: e342ba3c7dbeea81fe6698baeb486cf7f7a32040
     - name: slirp4netns
-      version: 1.2.3-1.module+el8.10.0+91022+ea2ec71c
-      hash: 356926e9f23c66685fe53470940f3a204919298f
+      version: 1.2.3-1.module+el8.10.0+91087+698d4460
+      hash: 539fba973d2ce6648e3ec8396dad7404c2958011
     - name: snappy
       version: 1.1.8-3.el8
       hash: 0b7eb0df322e1ed39a631a57265b4a37c7be0c00
@@ -4111,8 +4111,8 @@ os:
       version: 3.26.0-21.el8_10
       hash: cb2c146a3fb6546845ad4f7921db358121d0a649
     - name: sudo
-      version: 1.9.5p2-1.0.1.el8_10.5
-      hash: 5434824da67827b7cd558cd45cecfcea6a7d1509
+      version: 1.9.5p2-2.0.1.el8_10
+      hash: 226a8ae4811fbdf07696e482f27ff7233f149c41
     - name: systemd
       version: 239-82.0.13.el8_10.19
       hash: 49d1e20ed443f148cb8fbb3ad2da1a6879c37c07
@@ -4129,8 +4129,8 @@ os:
       version: 239-82.0.13.el8_10.19
       hash: 0bc61882016ae9f61992289814038856cf5c62a3
     - name: tar
-      version: 1.30-11.el8_10
-      hash: 4456ddfc8b5ad0e02fd071689bd46f7a0051e8a4
+      version: 1.30-13.el8_10
+      hash: d30a375ffc503c091953387798299f432194b17d
     - name: thrift
       version: 0.13.0-2.el8
       hash: 91d6d0c96cac2ebb22c7dd74ee9ea95e55338144
@@ -4147,8 +4147,8 @@ os:
       version: 0.3.15-2.el8
       hash: 178478462a1ced9ef90beb443d9688ee4176fd6c
     - name: tzdata
-      version: 2026c-1.0.1.el8_10
-      hash: f3b60cbb09e6c33254248ae5a0ef6ce2b165d599
+      version: 2026e-1.0.1.el8_10
+      hash: dc4468df57f4f7871f3e2ae3fa69b9fa669fe5c3
     - name: udisks2
       version: 2.9.0-16.el8_10.1
       hash: baf7b91879596382c7001064fbefe6d9d56d9873
@@ -4159,8 +4159,8 @@ os:
       version: 2.32.1-48.0.2.el8_10
       hash: b33045f07a1d03489d4c3d627b540db9b815096a
     - name: vim-minimal
-      version: 8.0.1763-31.0.1.el8_10.7
-      hash: d994d2c894cde68632fd905b8c8c12571fe8ad6c
+      version: 8.0.1763-32.0.1.el8_10
+      hash: b579e127fdd3a7486cad3d1a659a2aec4d1d84c3
     - name: virtiofsd
       version: 1.8.0-3.el8
       hash: 7073396201e2ce47e98f5dd5ac28132eb6ab768c
@@ -4183,17 +4183,17 @@ os:
       version: 5.2.4-4.el8_6
       hash: 8c9f3722725416c3c46c4311b7b0b4f9b38d5fc9
     - name: yq
-      version: 4.53.6-1.el8
-      hash: cd86947fddc83bfd47ca33adc54bdbc82c4c8542
+      version: 4.54.1-2.el8
+      hash: 632bf491cfb3539e0c4be3069bdb454513d3472c
     - name: zlib
       version: 1.2.11-25.el8
       hash: 15db679f0556f628821355228706ebaef252f572
   - version: 1.32
     images:
     - image: container-registry.oracle.com/olcne/ock:1.32
-      sha: "sha256:39da3d65b8b0a8d9518de4cf10ec6e1a42fab90c65c47a1c21c07d314d9f155a"
+      sha: "sha256:5acc007d305a01bf4817a8ae9fd321580d89d7895f5f7cde76ce67d2540e4018"
     - image: container-registry.oracle.com/olcne/ock-ostree:1.32
-      sha: "sha256:56ee78976b211dae600b74762a598930107d4e6a3d61302b0e22e02d524d7ad0"
+      sha: "sha256:8fed5f5de4eb7ea19f105ac0917f480046102231dbbf48aaaa185dee31944afc"
     rpms:
     - name: acl
       version: 2.4.0-1.el8_10
@@ -4214,26 +4214,26 @@ os:
       version: 4.4.20-6.el8_10
       hash: 206b8c8d4d04aa54e4579a020caebc6569e8476b
     - name: bind-libs
-      version: 9.11.36-16.el8_10.14
-      hash: 2ac5acb21f192137638739d1e1347843075cfb63
+      version: 9.11.36-18.el8_10
+      hash: c2222f1ecbabb08a00139179100a3c1389af314a
     - name: bind-libs-lite
-      version: 9.11.36-16.el8_10.14
-      hash: 5bf8fcfe8fbc1cfb31349b76cc81679a5cf9d907
+      version: 9.11.36-18.el8_10
+      hash: 3c88c769ba508a8b7f40f5740de68cabf7b3f038
     - name: bind-license
-      version: 9.11.36-16.el8_10.14
-      hash: 219870a5a41c6caf5ee36f76414cbc8cfcd0d29e
+      version: 9.11.36-18.el8_10
+      hash: 0c6b97e635477361a25d5bc0822dd42a8dcee95c
     - name: bind-utils
-      version: 9.11.36-16.el8_10.14
-      hash: 1691c395cef77b5407e06674ab1a5be55e94f55b
+      version: 9.11.36-18.el8_10
+      hash: 0846cfbdf0f7b94969fbfdda4fed5f8277bee68a
     - name: bluez
       version: 5.63-5.el8_10
       hash: 8d254649327c9136960c1b8326362b0cda9cd1e7
     - name: brotli
-      version: 1.0.6-4.el8_10
-      hash: 9cf2bb1fdec6b6996a13724fc45b5b530c0216ae
+      version: 1.0.6-5.el8_10
+      hash: ff627e96644eb65038bc8bbf2bfa9b4e277c5321
     - name: bubblewrap
-      version: 0.4.0-2.el8_10
-      hash: 9a9a6dafab29a4abfc960fe3f546158351e11581
+      version: 0.4.0-3.el8_10
+      hash: a698cb39b414f4b32d14cc150cb8de0e4c15926a
     - name: bzip2
       version: 1.0.6-28.el8_10
       hash: 97d2fdc6e8c9577361d12fe2b541016472fc0187
@@ -4241,8 +4241,8 @@ os:
       version: 1.0.6-28.el8_10
       hash: 2130244aeeef99bfcf809e28aed48786e67ebf30
     - name: ca-certificates
-      version: 2025.2.80_v9.0.304-80.2.el8_10
-      hash: 96520b9db4235cb64413ba2c6f6217c5ae6d09b6
+      version: 2026.2.92_v9.0.319-81.3.el8_10
+      hash: c7733bc7d495e66dc50ee12c2dde626ccbef3045
     - name: checkpolicy
       version: 2.9-1.el8
       hash: 2a511af259e80f15f6a7f800714bc20d86fbf57a
@@ -4256,26 +4256,29 @@ os:
       version: 0.33-3.el8
       hash: 179d6e28df944723ec933c043bf62162eeb688ae
     - name: conmon
-      version: 2.1.10-1.module+el8.10.0+91022+ea2ec71c
-      hash: fea1a28bebc41a401088c4197430bc7432efcd20
+      version: 2.1.10-2.module+el8.10.0+91087+698d4460
+      hash: 0260ab95bd244bc6620bbad63d9c6348887a29f8
     - name: conntrack-tools
       version: 1.4.4-11.el8
       hash: f449880d4254666c8db73c6355eff14f2687f4d6
+    - name: containernetworking-cni
+      version: 1.3.1-2.el8
+      hash: 6f69671c8c1792460386b7ec364bba98c0624485
     - name: containernetworking-plugins
-      version: 1.9.1-1.el8
-      hash: fd9d4132670b8a28673d21193c1de64c9899eca7
+      version: 1.9.1-2.el8
+      hash: 6d6b4a665cc64d248f60522ae6fe1c55d40ec5fa
     - name: containers-common
-      version: 1-82.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: e6c83b7b10b4525d8ddca6c20ee22da410979cf5
+      version: 1-82.0.1.module+el8.10.0+91087+698d4460
+      hash: 91c0a909e9db2ecf7af55b62ea05d9359b95586c
     - name: container-selinux
-      version: 2.229.0-3.module+el8.10.0+91022+ea2ec71c
-      hash: 44cdf51b8a56679a0c12be7e662b3c5ff4835c4e
+      version: 2.229.0-3.module+el8.10.0+91087+698d4460
+      hash: 25ca9de8fe47ab09edcbfcd37fd1135fcce4b03d
     - name: coreutils
-      version: 8.30-20.0.1.el8_10
-      hash: cb3575056dc21efd5a2da80285ea452e4cb757aa
+      version: 8.30-21.0.1.el8_10
+      hash: 8478e59a318b6ca8e4c2133eeda712d8beaeb839
     - name: coreutils-common
-      version: 8.30-20.0.1.el8_10
-      hash: 55c88dc06a85f8d5fb0f7d9cdd670e36b47be015
+      version: 8.30-21.0.1.el8_10
+      hash: 16dcbbc0e3cb2d046890ac2944296b9b73b6de1b
     - name: cpio
       version: 2.12-11.el8
       hash: aacdaabc96225772435ee869a68b895fdbd68d3e
@@ -4286,14 +4289,14 @@ os:
       version: 2.9.6-15.el8
       hash: ef9ba11048332bcac92301ec9a6b1a2fe0a0998d
     - name: cri-o
-      version: 1.32.11-1.el8
-      hash: 0e591d91b1940e01ea8ee400326fd10bf8b5a501
+      version: 1.32.11-2.el8
+      hash: b23f2ffcf6794b1d718c4de3445b5cb45bea32c0
     - name: cri-tools
       version: 1.32.0-1.el8
       hash: 41077f545ff7c608293d4323a60b0fae4810bd8e
     - name: criu
-      version: 3.18-5.module+el8.10.0+91022+ea2ec71c
-      hash: 273e5298bfa6aafbd76f1fc766c53a1d8b29017c
+      version: 3.18-5.module+el8.10.0+91087+698d4460
+      hash: 11ecb638910ef11e34cc595cd0ba9898f9fbdd13
     - name: crypto-policies
       version: 20230731-1.git3177e06.el8
       hash: 040329ad382ec2fbadc0cbf95d0ad6c4ab78233c
@@ -4304,8 +4307,8 @@ os:
       version: 2.3.7-7.el8
       hash: 7ef15bc53560b4e1964013ebce170778eaf05cfa
     - name: curl
-      version: 7.61.1-34.el8_10.13
-      hash: 94afc92b9c20875dee2b8a57a53c9336937645b9
+      version: 7.61.1-34.el8_10.18
+      hash: 9bf9ddf11405751237a6fcada52ed82a9990459b
     - name: cyrus-sasl-lib
       version: 2.1.27-6.el8_5
       hash: bff5133a48a1a70fda2ec757a382ec234fe675f2
@@ -4394,8 +4397,8 @@ os:
       version: 5.13-2.el8
       hash: 8779b6a7d0cee1027f44f927acebd3905e354851
     - name: expat
-      version: 2.5.0-2.el8_10.2
-      hash: 5d551f914818b9dc2549884b120b7a0e1c956841
+      version: 2.5.0-6.el8_10
+      hash: 14fc683fab51c761c543f591d29919aefd3eb4bb
     - name: file
       version: 5.33-27.el8_10
       hash: bad952a428f6325e86ba1f1944cd4cab5c6db8db
@@ -4433,14 +4436,14 @@ os:
       version: 2.9.7-19.0.1.el8
       hash: e0852225d5ae346b65c27219fb6f4bbf8454f102
     - name: fuse-overlayfs
-      version: 1.13-1.module+el8.10.0+91022+ea2ec71c
-      hash: 3158cead3aec0029bed1c3db4a606476625671fb
+      version: 1.13-1.module+el8.10.0+91087+698d4460
+      hash: c8edb60cbb86e28339c0af5847b1b947f0bfda91
     - name: fwupd
       version: 2.1.6-1.0.1.el8_10
       hash: b8a0532c44d7e819d758b89a75a9bbbfd178bb7a
     - name: gawk
-      version: 4.2.1-4.el8
-      hash: 0db6ddfa7cd5ab5717cc51cf5057b12ae3ee36bb
+      version: 4.2.1-5.el8_10
+      hash: 4fe15f4464f413c440789a9e2566f7984e8a4341
     - name: gdbm
       version: 1.18-2.el8
       hash: 7b01b089ecf46ab078a5007510ffde7ff9ee9800
@@ -4466,17 +4469,17 @@ os:
       version: 2.56.4-178.el8_10
       hash: 0680cfed12c6492866f2faad0c894ace5c8958a1
     - name: glibc
-      version: 2.28-251.0.5.el8_10.40
-      hash: 6f2b0018eaa436fd35f1c158f02c2c969fbe2db8
+      version: 2.28-251.0.5.el8_10.48
+      hash: f86d43137ea81baf420ec20a5c62b38db237e9e1
     - name: glibc-all-langpacks
-      version: 2.28-251.0.5.el8_10.40
-      hash: d11a8b1655e28d18581ece92ee161c85dea8ba51
+      version: 2.28-251.0.5.el8_10.48
+      hash: 48e840dc8b0c3ffcad61447ee5021431fa773aff
     - name: glibc-common
-      version: 2.28-251.0.5.el8_10.40
-      hash: 5b7a1364cbc92cec4f0766e0890b1116d1bb8a99
+      version: 2.28-251.0.5.el8_10.48
+      hash: 63a6853e4728e8055c91b7b5ccedf0bbd1c5a8f0
     - name: glibc-gconv-extra
-      version: 2.28-251.0.5.el8_10.40
-      hash: a866213f3382221a5a1187aada1f29bb2428521e
+      version: 2.28-251.0.5.el8_10.48
+      hash: 718803d78d80874fabc9bd849a4ed697c72a8b17
     - name: glusterfs
       version: 6.0-56.4.el8
       hash: 2d3a34335151f72dc779b0c34fe9e840310d0e87
@@ -4499,11 +4502,11 @@ os:
       version: 2.2.20-4.el8_10
       hash: 9cc776098a9a1b21b9b2a7621e678a49924568b8
     - name: gnutls
-      version: 3.6.16-8.el8_10.6
-      hash: 37e7b419631ba7c5d3cfa095b5893e89d62d85b2
+      version: 3.6.16-8.0.1.el8_10.6
+      hash: 9b52f963e14cdb82e562ba16c1e3a1bd4e8b23e1
     - name: gobject-introspection
-      version: 1.56.1-1.el8
-      hash: 17fc169f554479e5e90e3dd139d4e9905e3cca69
+      version: 1.56.1-2.el8_10
+      hash: 5d2c9727e116c42417068385a7222ccb1a401aa7
     - name: gpgme
       version: 1.13.1-12.el8
       hash: 0e2f5939ca60edb5ecf44397132b047e80a07cc0
@@ -4514,23 +4517,23 @@ os:
       version: 1.22.3-18.el8
       hash: ddcce88fba6e3b57058b83fc9b4c0f939312bd74
     - name: grub2-common
-      version: 2.02-170.0.1.el8_10.2
-      hash: fdd9fd9d442271d806ec5037cabab6470317a6b0
+      version: 2.02-170.0.2.el8_10.3
+      hash: d961936d38be5fa896d14d47aa83d713f568f3c0
     - name: grub2-efi-x64
-      version: 2.02-170.0.1.el8_10.2
-      hash: 5ab918a11a7fc8f3ff42db9578c705f4455224aa
+      version: 2.02-170.0.2.el8_10.3
+      hash: 53010fe39ba4ee284a682e1317419a8ebb1d7eb0
     - name: grub2-tools
-      version: 2.02-170.0.1.el8_10.2
-      hash: 8407601a5321cc6dc4dbfe466cf358c5832f5f5a
+      version: 2.02-170.0.2.el8_10.3
+      hash: fdf77c7350c63fb37b9bc20aacdeea366e6e1109
     - name: grub2-tools-efi
-      version: 2.02-170.0.1.el8_10.2
-      hash: 4d9a389907bf1ec8cf53350eb0d28cccdfa4529c
+      version: 2.02-170.0.2.el8_10.3
+      hash: d2367fcb6cf5c7c953538bc36984433f1310e6e2
     - name: grub2-tools-extra
-      version: 2.02-170.0.1.el8_10.2
-      hash: 9924607726ebbfe11ee71e86fb582cc724b18170
+      version: 2.02-170.0.2.el8_10.3
+      hash: b961b9014e95040b81a6b9a7d61b4acac572938a
     - name: grub2-tools-minimal
-      version: 2.02-170.0.1.el8_10.2
-      hash: 28f827e8911cc428066bee4dad7b9b3e69a2a194
+      version: 2.02-170.0.2.el8_10.3
+      hash: 61b79fb943b958f7df9982ef1ac2494112d4a1a3
     - name: grubby
       version: 8.40-51.0.1.el8_10
       hash: be50682e5da1c689b82a11f4f6a459770c2f38bd
@@ -4586,11 +4589,11 @@ os:
       version: 1.9.2-1.el8
       hash: 3dbbd0695f014615e313bcfa4cf42841cd064bb9
     - name: iscsi-initiator-utils
-      version: 6.2.1.4-9.git095f59c.0.3.el8_10
-      hash: 37fb28f6527c9e7182728ea9a1178fc276821fe0
+      version: 6.2.1.4-9.git095f59c.0.4.el8_10
+      hash: 252550d174bc83fa8e4a543092a659a80e0717e9
     - name: iscsi-initiator-utils-iscsiuio
-      version: 6.2.1.4-9.git095f59c.0.3.el8_10
-      hash: eac11103280a949b69c955a6bf4a871b09af668c
+      version: 6.2.1.4-9.git095f59c.0.4.el8_10
+      hash: 8812b652c40820f86af58d947fbd7392b10727f6
     - name: isns-utils-libs
       version: 0.99-1.el8_10.1
       hash: 17ad7b98fff85f82273dd65cc1eb921a6afb69b3
@@ -4607,29 +4610,29 @@ os:
       version: 1.4.4-1.el8
       hash: 6e8b3766026f2799ad5950928157c578ed7f3043
     - name: kata-containers
-      version: 4.1.0-1.el8
-      hash: f6e01ca2ada88a887d8be5fd129364937d656bd2
+      version: 4.2.0-1.el8
+      hash: 45ba2954e0167df0a8686de64f28f451289f8f4e
     - name: kbd
-      version: 2.0.4-11.el8
-      hash: 492bae89c6578ae81138d84b2554ad9eb2029671
+      version: 2.0.4-11.el8_10.1
+      hash: 84f953f8b2958791b24107885935efe0caa536c9
     - name: kbd-legacy
-      version: 2.0.4-11.el8
-      hash: b1f4e379f48e461770944f125525da201e442ec9
+      version: 2.0.4-11.el8_10.1
+      hash: e8be7381649391d310d3d3359a16df7794716339
     - name: kbd-misc
-      version: 2.0.4-11.el8
-      hash: b32b2c66424a7878247b59c1136a236208275852
+      version: 2.0.4-11.el8_10.1
+      hash: bd717c3e90fe7c6ae01946f0fb088a1e2234bf37
     - name: keepalived
       version: 2.1.5-11.el8_10
       hash: 5400aeaf1e576e9fb06198645bbc6f553fb74d67
     - name: kernel-uek-container
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: 5ef26e527779868f111e01fc2710088fbfced4ee
+      version: 5.15.0-326.222.4.el8uek
+      hash: cdca71d71d5029271e29b513ae8da1c3a54ab3fd
     - name: kernel-uek-core
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: 1416102e8ad8e0e6d30a85f7e3184dee0682f186
+      version: 5.15.0-326.222.4.el8uek
+      hash: feaafd5caeea26af71a4faf720c64c8682d33959
     - name: kernel-uek-modules
-      version: 5.15.0-324.217.5.2.el8uek
-      hash: af71847c4f3cc803f9217b6416d023bfa9813d54
+      version: 5.15.0-326.222.4.el8uek
+      hash: 1041c1a29babcaa10e15b54b059040b9ae220b69
     - name: keyutils
       version: 1.5.10-9.0.1.el8
       hash: 2ee69624fc08a8d724049b6520050d5b4b2ab5af
@@ -4649,20 +4652,17 @@ os:
       version: 1.18.2-34.0.1.el8_10
       hash: d1fdf75da7d5740dec069195eb04c553938cb35e
     - name: kubeadm
-      version: 1.32.13-2.el8
-      hash: a5c540e0e3127c56aa56c693e5ad57565783cc06
-    - name: kubectl
-      version: 1.32.13-2.el8
-      hash: 7cf9280ab5173494a007d38ad7293ff0b44a2971
-    - name: kubelet
-      version: 1.32.13-2.el8
-      hash: 7b09d1f7e71e581eb8b8352d505c3694d78b4672
-    - name: kubernetes-cni
-      version: 1.2.3-2.el8
-      hash: 7ee2637c15b8cdf0a667694b7bac8508453ed864
-    - name: kubernetes-imgs
       version: 1.32.13-3.el8
-      hash: 3d1ce7ca3808aba4bdf4208cc57e82d41faaaf1a
+      hash: 092953ee71cccacd74138ce646023e44890d308f
+    - name: kubectl
+      version: 1.32.13-3.el8
+      hash: 4832e55c4c6c6066a791f9cfda8e575c3b874e25
+    - name: kubelet
+      version: 1.32.13-3.el8
+      hash: 768bd56ec1aa42b2376f033f93dda66cd429e622
+    - name: kubernetes-imgs
+      version: 1.32.13-4.el8
+      hash: 987a93be8171f8b3a0cac94701182aa8fb14f08f
     - name: less
       version: 530-3.el8_10
       hash: 9757a46a9d1667093f4e018af15e0a5b1cb41535
@@ -4736,8 +4736,8 @@ os:
       version: 0.6.12-4.el8_2.1
       hash: d97c04798cd504df6acbe28f1ced1b19c6231616
     - name: libcurl
-      version: 7.61.1-34.el8_10.13
-      hash: 8ead890160d58cb60d1a2fc1078f61b842396714
+      version: 7.61.1-34.el8_10.18
+      hash: b638643620d493b3fc0f3ddc3472cc8971b043f2
     - name: libdb
       version: 5.3.28-42.0.1.el8_4
       hash: 93d98ec64ffb968a5d16e8d902b4541ec394be28
@@ -4754,8 +4754,8 @@ os:
       version: 4.24-6.el8
       hash: 2ecec90e447767984c44d5bfe9eae52be627eeb4
     - name: libevent
-      version: 2.1.8-5.el8
-      hash: c4ade184aa910e3c8bbecc1bdf0789ce7cdc4537
+      version: 2.1.8-11.el8_10
+      hash: 8c967edd5580c28400dbf179e7ff62cfbda3b76d
     - name: libfdisk
       version: 2.32.1-48.0.2.el8_10
       hash: be6fe3a89649d94305622dac34daa7cd9414de1d
@@ -4766,14 +4766,14 @@ os:
       version: 3.1-24.el8
       hash: 2e418a4a80aa310d6dc8d435ee3dea8193cde402
     - name: libgcc
-      version: 8.5.0-28.0.1.el8_10
-      hash: e825bcf1742e4df18c6a608ac8f2d0d42d0c2c87
+      version: 8.5.0-30.0.1.el8_10
+      hash: 589c0453394b252298b73005487e427a00629f57
     - name: libgcrypt
       version: 1.8.5-8.el8_10
       hash: 43a56d7a4a80d8cb87cfeadc75e22ede97c74214
     - name: libgomp
-      version: 8.5.0-28.0.1.el8_10
-      hash: 50db9742b0373f64c03cebec2a125f179b72ac44
+      version: 8.5.0-30.0.1.el8_10
+      hash: de0df262cfe4be58bc0ec3cceb1653596f5f7aed
     - name: libgpg-error
       version: 1.31-1.el8
       hash: 9189c6fb1b5038c206a9f310b29dcf63c7b6f8a6
@@ -4790,14 +4790,14 @@ os:
       version: 1.3.1-40.el8
       hash: 731e73b6b1f7485e4e36269a4da46b85c6b8fa84
     - name: libiscsi
-      version: 1.18.0-8.module+el8.10.0+90906+a4794619
-      hash: 41388aef99989e77457305944eb4a273e7b1b04b
+      version: 1.18.0-8.module+el8.10.0+91004+a918c063
+      hash: d976e90bb6808f1c7e721e01ec4563f239f03ec8
     - name: libkcapi
-      version: 1.4.0-2.0.1.el8
-      hash: 977deeb100e4186b0e472005cd7b0aa0919f933e
+      version: 1.4.0-3.0.1.el8_10
+      hash: c09889e81f76a2e734eeeec3c8e20464c0c4033e
     - name: libkcapi-hmaccalc
-      version: 1.4.0-2.0.1.el8
-      hash: 420a7e44d2d324811d55bc4eeef66bc43e59b971
+      version: 1.4.0-3.0.1.el8_10
+      hash: a2b2023ae8e2bad65ddcfcc8757a371e6ba1c9bc
     - name: libksba
       version: 1.3.5-9.el8_7
       hash: f3a270f6656be71d89bee333b9eba3e3f26ca39c
@@ -4853,8 +4853,8 @@ os:
       version: 0.2.1-40.el8
       hash: 570a00da2a628e56f2ec35ba77c6051b59b6e47d
     - name: libpcap
-      version: 1.9.1-5.el8
-      hash: 54b9b03b0908b585737d3f8125b53ad71dcc5f39
+      version: 1.9.1-6.el8_10
+      hash: 64beef6f0b0c6454b1e003fe23adcd3f1bfb56d7
     - name: libpciaccess
       version: 0.14-1.el8
       hash: 58baa15cf6a17786a04b0b080f86ede31982072d
@@ -4913,8 +4913,8 @@ os:
       version: 2.11-5.el8
       hash: 7abfe541f9bcc93d10d9a38212643c69e6b8091c
     - name: libslirp
-      version: 4.4.0-2.module+el8.10.0+91022+ea2ec71c
-      hash: cea516080c05e5e202d9bc608bf84f57ae7df82f
+      version: 4.4.0-2.module+el8.10.0+91087+698d4460
+      hash: 34f2a686769ce1ef9599accec2507665474b1f4e
     - name: libsmartcols
       version: 2.32.1-48.0.2.el8_10
       hash: 3b7ed78edce8015eb0f33061bb773e69d58034d1
@@ -4931,8 +4931,8 @@ os:
       version: 0.9.6-17.el8_10
       hash: 9185cbd4a3f4a38bc6c1ce6fdf773f0fc4b0bfd4
     - name: libstdc++
-      version: 8.5.0-28.0.1.el8_10
-      hash: f69b44dc6db10920d1b0cc04f62aacd41cfcec3e
+      version: 8.5.0-30.0.1.el8_10
+      hash: ef8a845b0cb0ecc02be49cce4e91a17336e27c93
     - name: libtasn1
       version: 4.13-6.el8_10
       hash: 39caae0df26b9eadc17fe62bd1b79b940c0ed56e
@@ -4973,8 +4973,8 @@ os:
       version: 0.9.1-1.el8
       hash: c8f68b43b05e97f7815d3d37c083eedcea68197b
     - name: libxml2
-      version: 2.9.7-21.el8_10.7
-      hash: 4ce505081e668992b889d3f6f21aa7459b5cfc8c
+      version: 2.9.7-21.el8_10.10
+      hash: 36b091ebe0e179bd0c84d63eab2544cdfb45076e
     - name: libxmlb
       version: 0.3.28-2.el8_10
       hash: 71c0dfee46f08321dcc4477609b39e860c2a354c
@@ -4985,11 +4985,11 @@ os:
       version: 1.4.4-1.0.1.el8
       hash: fbcfddfd6315d835986727e279f02d1c8cb0081c
     - name: linux-firmware
-      version: 20260615-999.48.gite7eb98af.el8
-      hash: 6524849c22974e2cbc7ed057521af9f0d8abc273
+      version: 20261001-999.50.git965ee9b6.el8
+      hash: a24dcc2dd59b7b9d876b7b0ccbe8081c8a749cfa
     - name: linux-firmware-core
-      version: 20260615-999.48.gite7eb98af.el8
-      hash: 689b925313abe5be2023a7073477bc49a86ea191
+      version: 20261001-999.50.git965ee9b6.el8
+      hash: d33065b997cd74846dec3104c4ba30c6ef9fd273
     - name: lm_sensors-libs
       version: 3.4.0-23.20180522git70f7e08.el8
       hash: b31ff3a554604a43d66773ee3bae702aae5a6d83
@@ -5015,14 +5015,14 @@ os:
       version: 2.08-14.el8
       hash: b8473630bf347774a05efa06698e0938ce7fa8a1
     - name: mariadb-connector-c
-      version: 3.1.11-2.el8_3
-      hash: 0b4c7b3be49a90c3ec2d63e01b936c068d19042b
+      version: 3.1.11-3.el8_10
+      hash: ebdbcf7a5e84afeb0353e6b1c828c16e3780f6d4
     - name: mariadb-connector-c-config
-      version: 3.1.11-2.el8_3
-      hash: 3e367a200ed42ab2e5f5cb8fd3156546241bccaa
+      version: 3.1.11-3.el8_10
+      hash: bc7d51c7a8a9299bd6bbece6193b9eaec5f43cde
     - name: mdadm
-      version: 4.2-19.0.5.el8_10
-      hash: 5048d133b7c19a4be7bad7e64b5f1929786c96f5
+      version: 4.2-20.0.1.el8_10
+      hash: f832751a56b96c5dbaa2e887c2e5e29ba99cc74f
     - name: memstrack
       version: 0.2.5-2.el8
       hash: 90010ed5d5cb80a352fe6924fcd69465bbd287aa
@@ -5081,26 +5081,26 @@ os:
       version: 1.5-4.el8
       hash: 8a54f7cfb9952309fb057b7465170c7a951a175c
     - name: nspr
-      version: 4.36.0-2.el8_10
-      hash: d6e6b7d1f475e873c4edd0fd957a1ed1bcd85398
+      version: 4.39.0-3.el8_10
+      hash: 3bdb697b2bbb0fdb338243583c42ad35034df71f
     - name: nss
-      version: 3.112.0-8.el8_10
-      hash: 92aa95230569cb874b7a86aa6df8691a68015f22
+      version: 3.124.0-5.el8_10
+      hash: bd8c27f192429d641955dd58d3926e1e6409bd88
     - name: nss-altfiles
       version: 2.18.1-12.el8
       hash: 256767272ffafaa32571b89375feb6fc3c34fa7f
     - name: nss-softokn
-      version: 3.112.0-8.el8_10
-      hash: 0b4bb1d226ba75e58e1ca7ac20a45f248b9cd0bd
+      version: 3.124.0-5.el8_10
+      hash: 6048b1e9287d2f8e77e757a3b9e2ccdc34773f2b
     - name: nss-softokn-freebl
-      version: 3.112.0-8.el8_10
-      hash: 5a5189b0bfa5bbff701ec28429cc80628a079aad
+      version: 3.124.0-5.el8_10
+      hash: fb3d926e9fcdaf5b3907b03e95400ce2a5025b20
     - name: nss-sysinit
-      version: 3.112.0-8.el8_10
-      hash: bbf6eba1f8542044b75eff42e1b7093e037916db
+      version: 3.124.0-5.el8_10
+      hash: e9311ffdb0b6d63e647afff7364ad396b6c67e9f
     - name: nss-util
-      version: 3.112.0-8.el8_10
-      hash: b4539f4d15e3f0b4502f1a86b0a7ce8c73009686
+      version: 3.124.0-5.el8_10
+      hash: b98be107a91f392fdfd4f701c92fb9b2e7c4ff3f
     - name: numactl-libs
       version: 2.0.16-4.el8
       hash: 5e9f2effcb4061d84435e7dbbeafd822775cc88f
@@ -5114,20 +5114,20 @@ os:
       version: 2.4.46-21.el8_10
       hash: 009bcb3f60e76ec3478f2417ffcf19bec3844d29
     - name: openssh
-      version: 8.0p1-30.0.1.el8_10
-      hash: 0686364ab0cafc539cfc13b86a2e404f43579117
+      version: 8.0p1-34.0.1.el8_10
+      hash: 0e79b3a7004072b33877b45238209cd68f1bb7fe
     - name: openssh-clients
-      version: 8.0p1-30.0.1.el8_10
-      hash: 86b520026ff7cea49de9cf74d7a5c6d3e0c34f28
+      version: 8.0p1-34.0.1.el8_10
+      hash: b01e914a97945bbf4bdde4da113afd88f77ae176
     - name: openssh-server
-      version: 8.0p1-30.0.1.el8_10
-      hash: af41650e4b1920162a825703b5a7bf10821f8293
+      version: 8.0p1-34.0.1.el8_10
+      hash: 47a499d3557c1eee8e168886c551af3f55b97ab9
     - name: openssl
-      version: 1.1.1k-17.el8_6
-      hash: eafbf6d13baf49627af930776ad6f24e57b829b2
+      version: 1.1.1k-18.el8_6
+      hash: 578a7e45a31c5b9b8936d982969942d43a2dd54e
     - name: openssl-libs
-      version: 1.1.1k-17.el8_6
-      hash: f8d942ba7830516bfbf70c70be2ae73addb640e1
+      version: 1.1.1k-18.el8_6
+      hash: e58d40d67b585b78b2a08aa02b5cdda9c521f802
     - name: openssl-pkcs11
       version: 0.4.10-3.el8
       hash: 06b546533bebb603a7bf88633880658d63f77583
@@ -5159,8 +5159,8 @@ os:
       version: 0.80-4.el8
       hash: 4389e6b1ae5fef8128b9c421dc74af4bc9252da5
     - name: pcre2
-      version: 10.32-3.el8_6
-      hash: 29267d7f470a8702dfbac9c332f33a7fa7803324
+      version: 10.32-4.el8_10
+      hash: 745fa57d4e6a925af4a5afc184cf7543c4639391
     - name: pcre
       version: 8.42-6.el8
       hash: 8b60d9033fcd13fa47e91d76f541134327049cd3
@@ -5183,8 +5183,8 @@ os:
       version: 2.97-3.el8
       hash: de4dffbcc01ed7337b1c97a3392814880dc8cae9
     - name: perl-Errno
-      version: 1.28-423.el8_10
-      hash: ed62ef6c397e6aab72ffc67634f45ad8232edc5b
+      version: 1.28-423.el8_10.1
+      hash: 19d3d3a1a6a76bc2d451e8337f395b258a58567a
     - name: perl-Exporter
       version: 5.72-396.el8
       hash: f0320f38da5b8d30b2dba3bbd04f73838ace1957
@@ -5201,11 +5201,11 @@ os:
       version: 0.074-3.el8
       hash: 8a1d580a62bfca125a0a4b63756052c44d59260b
     - name: perl-interpreter
-      version: 5.26.3-423.el8_10
-      hash: 856be294d21f62b0c8e5bfc0656f123bc5e39512
+      version: 5.26.3-423.el8_10.1
+      hash: af1b3c5e7bbde575f98e08e80507fde5ab5e9390
     - name: perl-IO
-      version: 1.38-423.el8_10
-      hash: 1ab8234929e2bb814b1628bd1ccf14ba2e305906
+      version: 1.38-423.el8_10.1
+      hash: e92eb3eeec9ac55bb7aad493c29c5883952b5876
     - name: perl-IO-Socket-IP
       version: 0.39-5.el8
       hash: ad985ea27946533b759be1a70a8a8d5580945fa7
@@ -5216,11 +5216,11 @@ os:
       version: 3.11-3.el8
       hash: 8ce7d2bc52b2f66626d9b5803c56635c76cc2c29
     - name: perl-libs
-      version: 5.26.3-423.el8_10
-      hash: 51a0757a945b4e007e123d030b1ad2ff6993c8ae
+      version: 5.26.3-423.el8_10.1
+      hash: 88cb6f1898095259f370a136a602d1c20eb76fb7
     - name: perl-macros
-      version: 5.26.3-423.el8_10
-      hash: 377bff8ea456408d1b9fe3914858d15391d07a64
+      version: 5.26.3-423.el8_10.1
+      hash: 88cdd84329a3096a0bb77a00151c0025a584ad21
     - name: perl-MIME-Base64
       version: 3.15-396.el8
       hash: cfe13b9c5c0d3977504a9426ee949da1678317e6
@@ -5285,8 +5285,8 @@ os:
       version: 1.25-396.el8
       hash: 66dc51ed1ce2c09938faa353d2af32cc17c5f0d7
     - name: perl-URI
-      version: 1.73-3.el8
-      hash: 7d64c41eb6ff7367914943408aa9adffa48c7ecd
+      version: 1.73-4.el8_10
+      hash: 86151fecdf237d387a2779d6a5783d07d0a38397
     - name: pigz
       version: 2.4-4.el8
       hash: 322312e732ee2c92d300bc5a88748b39bfcd7355
@@ -5297,8 +5297,8 @@ os:
       version: 0.38.4-4.el8
       hash: fa48e59215038e2c10019ff4f66dcf3d01dec56e
     - name: platform-python
-      version: 3.6.8-78.0.1.el8_10
-      hash: b390385c4f5f6b3c1ba76d227dff74d08c8c6b42
+      version: 3.6.8-79.0.1.el8_10
+      hash: b5c6eced8feb1c14e205d01ddb7f732f0259cbf8
     - name: platform-python-pip
       version: 9.0.3-24.el8
       hash: 43cf4be47abcf15a33e1792a528094bddeb26c73
@@ -5306,17 +5306,17 @@ os:
       version: 39.2.0-9.el8_10
       hash: c3823c1bd15423897ab90d349347ce7c82cffd55
     - name: podman
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: be29427baab6f2a17647558e2ebd6970779f69fd
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 97f5e9e0c3a5212715cf69921ecdecfce4fb2113
     - name: podman-catatonit
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 1ce2b1b0ceb173075e9b2bc50b8570a294aa8d2d
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: c001bb7831effc5ae81c1c90a150a10479c315e4
     - name: podman-gvproxy
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 2809864898267ae58edce310e92ae8cea765cc60
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 751a1fc051b58271e5a18ec2d0f4dd2ef29aa3ae
     - name: podman-plugins
-      version: 4.9.4-37.0.1.module+el8.10.0+91022+ea2ec71c
-      hash: 00ea6456106ac5a7a650d50236b0bb0fdfc4138d
+      version: 4.9.4-38.0.1.module+el8.10.0+91087+698d4460
+      hash: 51b0177a901f3e723d28874ca16ce672fdcd9d99
     - name: policycoreutils
       version: 2.9-26.0.1.el8_10
       hash: 68ca7657a1392b41573f4392fe2576c089e8022a
@@ -5351,8 +5351,8 @@ os:
       version: 3.1.2-1.0.1.el8_10.1
       hash: dfa742e4ee557ae2a6cd973f99f173119d97dcb0
     - name: python3-bind
-      version: 9.11.36-16.el8_10.14
-      hash: d87aca362f0010e359609a86f5c13c56c94dc7dd
+      version: 9.11.36-18.el8_10
+      hash: d997a7090cf701d8344f53406f4b99ea9c01db51
     - name: python3-gobject-base
       version: 3.28.3-2.el8
       hash: 6f62e42ff19ef002c69d720e8e40c0fe9a21980b
@@ -5363,8 +5363,8 @@ os:
       version: 1.4.6-4.0.1.el8_10
       hash: 05470b6f817efe73f0c665976a992b2876f74695
     - name: python3-libs
-      version: 3.6.8-78.0.1.el8_10
-      hash: cbd868249a63dce88ad51d9f15600f98ff2de0c1
+      version: 3.6.8-79.0.1.el8_10
+      hash: 899fe15a65b51b3f53a6e4e28e43c190b528d42e
     - name: python3-libselinux
       version: 2.9-11.el8_10
       hash: aee9d8bfcb9600d77ff4b5c49a1dfa03ef43590d
@@ -5399,32 +5399,32 @@ os:
       version: 29.0.0-1.el8
       hash: 3c2399dd9eabe741c87db7b94489cef1e5a08d21
     - name: qemu-img
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: ea806cf19db75b108d228eabb80053612ee1f5f5
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 3e31c30f28ff094893c0010d675d27cb27d5a785
     - name: qemu-kvm
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 1f0fe0960ae522744d793f467a6530e3a0d4e569
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 44a919cdbc2a6f69fddf9bf1fc81a2cb09edf0f5
     - name: qemu-kvm-block-curl
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: cc1b9d0269f855757aa443519f1f4c7880ee35cf
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: b94520a5376de8dcb47035624132274cc127d30d
     - name: qemu-kvm-block-gluster
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 44046ca36324d837a05316ad9eea4c4ab7e8f46b
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 7022446e4ea3b022e8986836de0ea0461f0987f5
     - name: qemu-kvm-block-iscsi
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: d7aef3ad6e646a50b8657f3bf23a02dd858c1d6c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: ea3fe971b77d91c1ed9baef801f5245f9e39ffd7
     - name: qemu-kvm-block-rbd
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: bc145a346a5a2d7719d6bb2e37e391ad13103fd1
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 7b66c6af9e4b0b09ec20fcabbdc8cb9b53074bb2
     - name: qemu-kvm-block-ssh
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 3e425bedbb6594b1fb2b5463a7ac6a2863758b7c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 0c0145bf4fd3e51cb79bb021f4d7e9e0f4e37691
     - name: qemu-kvm-common
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 71e445a846b929882c64b9d746af433f6df6d97c
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 6343788a180fc09bf63538fb121234c348c186d3
     - name: qemu-kvm-core
-      version: 7.2.0-41.module+el8.10.0+90906+a4794619
-      hash: 61e3819213410a2364145d3d6441760669910868
+      version: 7.2.0-43.module+el8.10.0+91004+a918c063
+      hash: 93d1f487797f08e0cae408752dfc3033e15f364b
     - name: quota
       version: 4.04-14.el8
       hash: df32144c795f7ac486c2c60e430bb2fbece0ba11
@@ -5438,8 +5438,8 @@ os:
       version: 8.10-0.2.0.1.el8
       hash: 2aeee824a86bb89c5e9ab841a46d3bee10d125f7
     - name: rpcbind
-      version: 1.2.5-10.el8
-      hash: b7ebb54125c43e2258464d6ec18107196a6b9cc7
+      version: 1.2.5-11.el8_10
+      hash: a7ada6fe95b06e0f945d2590be8cb498c98f35ca
     - name: rpm
       version: 4.14.3-32.0.1.el8_10
       hash: 2eab5b427f4dd7a60d7d53bc7530004e75cb5773
@@ -5456,14 +5456,14 @@ os:
       version: 4.14.3-32.0.1.el8_10
       hash: c1bb1eeeb6d549e0c2a30b1a8ad3e45d494a4fef
     - name: runc
-      version: 1.2.9-6.module+el8.10.0+91022+ea2ec71c
-      hash: 7a535008dddb3250cf11ff59d103192251702c76
+      version: 1.2.9-9.module+el8.10.0+91087+698d4460
+      hash: 05b47bfd2ae2f3929bebd6b4a836b49949d35a50
     - name: seabios-bin
-      version: 1.16.0-4.module+el8.10.0+90906+a4794619
-      hash: e1a2c6a8259b671131701b736461e24bd8ff88e6
+      version: 1.16.0-4.module+el8.10.0+91004+a918c063
+      hash: 4d73595a01c9513c4098fcf0f4b9bb33759d74e0
     - name: seavgabios-bin
-      version: 1.16.0-4.module+el8.10.0+90906+a4794619
-      hash: 582b7efb1f3a19c8f460670fad81565c14cf0f23
+      version: 1.16.0-4.module+el8.10.0+91004+a918c063
+      hash: 45db8630a5e6354783f5b54a94c96a72eaf9a9ef
     - name: sed
       version: 4.5-5.el8_10
       hash: 868f5bc55b0a5b551fe634c285f1ccefbc931c95
@@ -5477,8 +5477,8 @@ os:
       version: 2.12.2-9.el8
       hash: 9a4b791e17606aa37f58f254603672d78b8ed358
     - name: sgabios-bin
-      version: 0.20170427git-3.module+el8.10.0+90906+a4794619
-      hash: 1b8848cc81d5600e3fde5f500b9bfe17dc953a6f
+      version: 0.20170427git-3.module+el8.10.0+91004+a918c063
+      hash: e114cf7ca50c70b5e7d9a735d8f88256096b7ebb
     - name: shadow-utils
       version: 4.6-23.el8_10
       hash: e61db07ab1db39b8549d9f581829b65194769d7e
@@ -5492,11 +5492,11 @@ os:
       version: 15.8-4.0.3.el8_10
       hash: 5574f83134b24ab4635feb961bdc26ca99beb1b8
     - name: skopeo
-      version: 1.14.6-4.module+el8.10.0+91022+ea2ec71c
-      hash: 1da399bb28860c58c1387230864180d45ff00d23
+      version: 1.14.6-5.module+el8.10.0+91087+698d4460
+      hash: e342ba3c7dbeea81fe6698baeb486cf7f7a32040
     - name: slirp4netns
-      version: 1.2.3-1.module+el8.10.0+91022+ea2ec71c
-      hash: 356926e9f23c66685fe53470940f3a204919298f
+      version: 1.2.3-1.module+el8.10.0+91087+698d4460
+      hash: 539fba973d2ce6648e3ec8396dad7404c2958011
     - name: snappy
       version: 1.1.8-3.el8
       hash: 0b7eb0df322e1ed39a631a57265b4a37c7be0c00
@@ -5507,8 +5507,8 @@ os:
       version: 3.26.0-21.el8_10
       hash: cb2c146a3fb6546845ad4f7921db358121d0a649
     - name: sudo
-      version: 1.9.5p2-1.0.1.el8_10.5
-      hash: 5434824da67827b7cd558cd45cecfcea6a7d1509
+      version: 1.9.5p2-2.0.1.el8_10
+      hash: 226a8ae4811fbdf07696e482f27ff7233f149c41
     - name: systemd
       version: 239-82.0.13.el8_10.19
       hash: 49d1e20ed443f148cb8fbb3ad2da1a6879c37c07
@@ -5525,8 +5525,8 @@ os:
       version: 239-82.0.13.el8_10.19
       hash: 0bc61882016ae9f61992289814038856cf5c62a3
     - name: tar
-      version: 1.30-11.el8_10
-      hash: 4456ddfc8b5ad0e02fd071689bd46f7a0051e8a4
+      version: 1.30-13.el8_10
+      hash: d30a375ffc503c091953387798299f432194b17d
     - name: thrift
       version: 0.13.0-2.el8
       hash: 91d6d0c96cac2ebb22c7dd74ee9ea95e55338144
@@ -5543,8 +5543,8 @@ os:
       version: 0.3.15-2.el8
       hash: 178478462a1ced9ef90beb443d9688ee4176fd6c
     - name: tzdata
-      version: 2026c-1.0.1.el8_10
-      hash: f3b60cbb09e6c33254248ae5a0ef6ce2b165d599
+      version: 2026e-1.0.1.el8_10
+      hash: dc4468df57f4f7871f3e2ae3fa69b9fa669fe5c3
     - name: udisks2
       version: 2.9.0-16.el8_10.1
       hash: baf7b91879596382c7001064fbefe6d9d56d9873
@@ -5555,8 +5555,8 @@ os:
       version: 2.32.1-48.0.2.el8_10
       hash: b33045f07a1d03489d4c3d627b540db9b815096a
     - name: vim-minimal
-      version: 8.0.1763-31.0.1.el8_10.7
-      hash: d994d2c894cde68632fd905b8c8c12571fe8ad6c
+      version: 8.0.1763-32.0.1.el8_10
+      hash: b579e127fdd3a7486cad3d1a659a2aec4d1d84c3
     - name: virtiofsd
       version: 1.8.0-3.el8
       hash: 7073396201e2ce47e98f5dd5ac28132eb6ab768c
@@ -5579,8 +5579,8 @@ os:
       version: 5.2.4-4.el8_6
       hash: 8c9f3722725416c3c46c4311b7b0b4f9b38d5fc9
     - name: yq
-      version: 4.53.6-1.el8
-      hash: cd86947fddc83bfd47ca33adc54bdbc82c4c8542
+      version: 4.54.1-2.el8
+      hash: 632bf491cfb3539e0c4be3069bdb454513d3472c
     - name: zlib
       version: 1.2.11-25.el8
       hash: 15db679f0556f628821355228706ebaef252f572
@@ -8372,6 +8372,16 @@ os:
       hash: 15db679f0556f628821355228706ebaef252f572
 base:
   kubernetes:
+  - version: 1.35.9
+    images:
+    - image: container-registry.oracle.com/olcne/kube-apiserver:v1.35.9
+      sha: "sha256:ac5ca327c6410829d9dd5039fedc6e05b444b61f8c5cd4645a7a193e01dd8375"
+    - image: container-registry.oracle.com/olcne/kube-controller-manager:v1.35.9
+      sha: "sha256:73a7a6e704a98ae0bfbce56a9d747bb3e3c18e0156f64ca3f856a98789fdb0d1"
+    - image: container-registry.oracle.com/olcne/kube-proxy:v1.35.9
+      sha: "sha256:6a392e96eac852374ba4f7e8a53ccdcae7c49303ac9cc59aefc7c1506cc04e3d"
+    - image: container-registry.oracle.com/olcne/kube-scheduler:v1.35.9
+      sha: "sha256:52932c74b4ee4bee7ece82eb4f185a06add43b9dc495bac32d07a6bda5cde126"
   - version: 1.35.8
     images:
     - image: container-registry.oracle.com/olcne/kube-apiserver:v1.35.8
@@ -8382,6 +8392,16 @@ base:
       sha: "sha256:bc4596a021d37c462d7233306ed079d182304531b2dcb149b3417e32ba720f0b"
     - image: container-registry.oracle.com/olcne/kube-scheduler:v1.35.8
       sha: "sha256:47228286f838462a56498bec091ddd0f0575aa66f29c230c4ceadf7c3429e1d2"
+  - version: 1.34.12
+    images:
+    - image: container-registry.oracle.com/olcne/kube-apiserver:v1.34.12
+      sha: "sha256:fca0f2a0e9df661a79f19a6766b5d8249bcc7441e19d06be8522afcc1dd3be86"
+    - image: container-registry.oracle.com/olcne/kube-controller-manager:v1.34.12
+      sha: "sha256:eb612781cac2f31fe1b98a625630607c0520a4e54f91c980ae92111c98fcab40"
+    - image: container-registry.oracle.com/olcne/kube-proxy:v1.34.12
+      sha: "sha256:3326476cd69d4ff604389eb8f7e4b4169b54b8833970545a7cf07de727d940a1"
+    - image: container-registry.oracle.com/olcne/kube-scheduler:v1.34.12
+      sha: "sha256:6904bbb12865f85ef7ddbc41f6456f71e8e4f8ac1cdeadaea9a55744846227b6"
   - version: 1.34.11
     images:
     - image: container-registry.oracle.com/olcne/kube-apiserver:v1.34.11
@@ -8395,13 +8415,13 @@ base:
   - version: 1.33.13
     images:
     - image: container-registry.oracle.com/olcne/kube-apiserver:v1.33.13
-      sha: "sha256:5a65c959caf3ae940c0b006b4ef0a196d8d0383da6459c14a6db2fd4fc993a85"
+      sha: "sha256:d57c5df5a1f7a96cc2f2f1a15e228274ff33ec1b242c11a68cc873b896a5d9f1"
     - image: container-registry.oracle.com/olcne/kube-controller-manager:v1.33.13
-      sha: "sha256:6f8f56697c2b49b1844b1b4facf440168bddf412f00e50df2a59b14082cadd33"
+      sha: "sha256:4333f0227d1fd6bdbab75018f124c8addeec85f1596c67e3afbf2742393a38b2"
     - image: container-registry.oracle.com/olcne/kube-proxy:v1.33.13
-      sha: "sha256:bc2cc918e909339d3ef8443e63023957bd730b9a268ce10ed993f7bceeadfd05"
+      sha: "sha256:9d169535401acd37c2f0e9e964a232fab5fcd2c5b231663b04835307086f6a86"
     - image: container-registry.oracle.com/olcne/kube-scheduler:v1.33.13
-      sha: "sha256:108d3389cda509baabb81e7468008debbbb3623b21849d469303b6531c0e41dc"
+      sha: "sha256:d295651ae190fde85045110b5192e27b7dc40b7c153c435d8be424250e5366ce"
   - version: 1.33.10
     images:
     - image: container-registry.oracle.com/olcne/kube-apiserver:v1.33.10
@@ -9073,7 +9093,7 @@ catalog:
     - image: "container-registry.oracle.com/olcne/fluent-operator:v3.4.0"
       sha: "sha256:559ed4afac03c1d60a8f91aff01a6b8f8fb1dcde747761d3b0512f8b149babab"
     - image: "container-registry.oracle.com/os/oraclelinux:8"
-      sha: "sha256:28578d0d30aa030aacdad29d6f1e6521d827be9684193c05ac18632f005b199c"
+      sha: "sha256:991c07ad0a05462b0869149e004c61d4ca193a5b3eb468d952eb44092805ab57"
   - version: 3.2.0
     kubernetes:
       - 1.32
@@ -9086,7 +9106,7 @@ catalog:
     - image: "container-registry.oracle.com/olcne/fluent-operator:v3.2.0"
       sha: "sha256:5b69e4970fabb828b9612ab302a9643fd9c55d28502a7e57b7cc3d565f99389e"
     - image: "container-registry.oracle.com/os/oraclelinux:8"
-      sha: "sha256:28578d0d30aa030aacdad29d6f1e6521d827be9684193c05ac18632f005b199c"
+      sha: "sha256:991c07ad0a05462b0869149e004c61d4ca193a5b3eb468d952eb44092805ab57"
   grafana:
   - version: 10.2.6
     kubernetes:
@@ -9801,7 +9821,7 @@ catalog:
     - image: "container-registry.oracle.com/olcne/alertmanager:v0.33.1"
       sha: "sha256:4c0d587bfe744cf018a3f89beef51ddf8da42310c6417fc7718fe0038001159f"
     - image: "container-registry.oracle.com/olcne/kubectl:v1.33.13"
-      sha: "sha256:7834903cfa0cbaae695c0cf292e3d0f0776555757ef3dd83a1c39a52c7fdf78c"
+      sha: "sha256:5794fe41a43b16122d2f161a607b13b6357dc1e880d55c708c6a25460c5a3a8e"
     - image: "container-registry.oracle.com/olcne/kube-webhook-certgen:v1.15.1"
       sha: "sha256:d3d78f638fae626a5b3e1d586576dec35f30ec1dcf42588e9d086a2cb70d339d"
     - image: "container-registry.oracle.com/olcne/node-exporter:v1.12.1"
@@ -10462,7 +10482,7 @@ catalog:
       - 1.26
     images:
     - image: "container-registry.oracle.com/olcne/ocne-catalog:v2.0.0"
-      sha: "sha256:3b8c5ee7bdc52f094668231d8856e9c19490dfdab5536c28e2c5733982caab28"
+      sha: "sha256:d23d001381df2633b5edc52b9764ef3b4793082dbbb23eaa24793580ece89fbe"
   ocne-ha-monitor:
   - version: 2.0.0
     kubernetes:
@@ -10477,7 +10497,7 @@ catalog:
       - 1.26
     images:
     - image: "container-registry.oracle.com/os/oraclelinux:8"
-      sha: "sha256:28578d0d30aa030aacdad29d6f1e6521d827be9684193c05ac18632f005b199c"
+      sha: "sha256:991c07ad0a05462b0869149e004c61d4ca193a5b3eb468d952eb44092805ab57"
   olvm-capi:
   - version: 1.0.0
     kubernetes:
@@ -10505,7 +10525,7 @@ catalog:
     - image: "container-registry.oracle.com/olcne/opensearch:2.15.0"
       sha: "sha256:6a1f8e257a15dbd308f8f206f6045887dcbcc7856e4fc4d9a905139eb1e4eb18"
     - image: "container-registry.oracle.com/os/oraclelinux:8"
-      sha: "sha256:28578d0d30aa030aacdad29d6f1e6521d827be9684193c05ac18632f005b199c"
+      sha: "sha256:991c07ad0a05462b0869149e004c61d4ca193a5b3eb468d952eb44092805ab57"
   opensearch-dashboards:
   - version: 2.15.0
     kubernetes:
@@ -11047,7 +11067,7 @@ catalog:
       - 1.29
     images:
     - image: "container-registry.oracle.com/olcne/ui-plugins:v2.0.0"
-      sha: "sha256:5d948822a2b251bedb1e080b011937989fdf2daeaaf1386c1beae169bba75f0f"
+      sha: "sha256:ef2508b75a98063c40cfd3907c009693b72eb3294b46c13cd3964acfd9531a9a"
     - image: "container-registry.oracle.com/olcne/ui:v0.35.0"
       sha: "sha256:9a2baaa1372de36957a04e3ca6f4e6805172a600abbdab18f81977b7dbd84a09"
   - version: 2.2.0
@@ -11058,7 +11078,7 @@ catalog:
       - 1.29
     images:
     - image: "container-registry.oracle.com/olcne/ui-plugins:v2.0.0"
-      sha: "sha256:5d948822a2b251bedb1e080b011937989fdf2daeaaf1386c1beae169bba75f0f"
+      sha: "sha256:ef2508b75a98063c40cfd3907c009693b72eb3294b46c13cd3964acfd9531a9a"
     - image: "container-registry.oracle.com/olcne/ui:v0.31.1"
       sha: "sha256:99d6e68f61284fa3c28c6c0b124e3c5f03da8e1705a6c98d51a25a3189aa0a1b"
   - version: 2.0.0
@@ -11074,6 +11094,6 @@ catalog:
       - 1.26
     images:
     - image: "container-registry.oracle.com/olcne/ui-plugins:v2.0.0"
-      sha: "sha256:5d948822a2b251bedb1e080b011937989fdf2daeaaf1386c1beae169bba75f0f"
+      sha: "sha256:ef2508b75a98063c40cfd3907c009693b72eb3294b46c13cd3964acfd9531a9a"
     - image: "container-registry.oracle.com/olcne/ui:v0.23.2"
       sha: "sha256:f161b86df4e9461b86ff2107dd627981cdfdcfc3295f156584090c36b7d7147a"
